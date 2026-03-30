@@ -40,10 +40,23 @@ style: |
 
 # 自己紹介
 
-- **佐々木 涼平** (@rsasaki0109)
+- **佐々木 涼平**
+- X: @rsasaki010 / GitHub: @rsasaki0109
 - ロボティクス技術の社会活用がメインの仕事
 - 最近、趣味のロボティクス・OSS 熱が再加熱中
 - **OSS きっかけで今の会社に入社**
+
+---
+
+# X
+
+![w:900 center](img/x_profile.png)
+
+---
+
+# GitHub
+
+![w:900 center](img/github_profile.png)
 
 ---
 
