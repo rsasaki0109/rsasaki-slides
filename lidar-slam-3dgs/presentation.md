@@ -34,11 +34,9 @@ style: |
 
 # 綺麗な 3DGS でも<br>ロボットの地図には使えないことがある
 
-## カメラ姿勢のズレは PSNR に出ない<br>── LiDAR SLAM・VI-SLAM・SfM で検証
+## カメラ姿勢のズレは、いつもの画質評価では見えない<br>── LiDAR SLAM・VI-SLAM・SfM で検証
 
 @rsasaki0109
-
-<span class="credit">PSNR = Peak Signal-to-Noise Ratio（ピーク信号対雑音比）: 描画画像と実写真の近さ。高いほど良い</span>
 
 <!-- 15秒 / 累計 0:15 -->
 
@@ -93,6 +91,8 @@ style: |
 
 自分の姿勢では **全部 約 19 dB**、真値がむしろ最低
 → 3DGS は **姿勢のズレごと辻褄を合わせてしまう**
+
+<span class="credit">PSNR = Peak Signal-to-Noise Ratio（ピーク信号対雑音比）: 描画画像と実写真の近さ。高いほど良い</span>
 
 <!-- 60秒 / 累計 2:50 / 軌跡誤差は最良の相似変換で重ねた後の RMSE。0.23 m のズレでも真の位置では −4 dB -->
 
