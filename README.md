@@ -7,6 +7,8 @@ Marp で作成したスライドを GitHub Pages で公開するリポジトリ�
 | スライド | URL |
 |---------|-----|
 | オープンソース活動はいいぞ | [oss-is-good](https://rsasaki0109.github.io/rsasaki-slides/oss-is-good/) |
+| 3DGS のロボティクス活用 | [3dgs-robotics](https://rsasaki0109.github.io/rsasaki-slides/3dgs-robotics/) |
+| visloc-rs: VI-SLAM / SfM / 3DGS を Rust でフルスクラッチ | [visloc-rs](https://rsasaki0109.github.io/rsasaki-slides/visloc-rs/) |
 
 **スライド一覧:** https://rsasaki0109.github.io/rsasaki-slides/
 
