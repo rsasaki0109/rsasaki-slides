@@ -9,6 +9,7 @@ Marp で作成したスライドを GitHub Pages で公開するリポジトリ�
 | オープンソース活動はいいぞ | [oss-is-good](https://rsasaki0109.github.io/rsasaki-slides/oss-is-good/) |
 | 3DGS のロボティクス活用 | [3dgs-robotics](https://rsasaki0109.github.io/rsasaki-slides/3dgs-robotics/) |
 | visloc-rs: VI-SLAM / SfM / 3DGS を Rust でフルスクラッチ | [visloc-rs](https://rsasaki0109.github.io/rsasaki-slides/visloc-rs/) |
+| 3DGS のカメラ姿勢、LiDAR SLAM で作ると何が違う？ | [lidar-slam-3dgs](https://rsasaki0109.github.io/rsasaki-slides/lidar-slam-3dgs/) |
 
 **スライド一覧:** https://rsasaki0109.github.io/rsasaki-slides/
 
