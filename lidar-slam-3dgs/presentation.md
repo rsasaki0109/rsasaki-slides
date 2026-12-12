@@ -32,9 +32,9 @@ style: |
 <!-- _paginate: false -->
 <!-- _header: "" -->
 
-# 3DGS の PSNR は<br>カメラ姿勢のズレを測れない
+# 綺麗な 3DGS でも<br>ロボットの地図には使えないことがある
 
-## LiDAR SLAM・VI-SLAM・SfM の姿勢で検証し、<br>ズレを測る評価方法まで
+## カメラ姿勢のズレは PSNR に出ない<br>── LiDAR SLAM・VI-SLAM・SfM で検証
 
 @rsasaki0109
 
