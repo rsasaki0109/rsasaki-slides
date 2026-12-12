@@ -32,9 +32,9 @@ style: |
 <!-- _paginate: false -->
 <!-- _header: "" -->
 
-# その PSNR、<br>カメラ姿勢のズレを見逃してます
+# 3DGS の PSNR は<br>カメラ姿勢のズレを測れない
 
-## LiDAR SLAM・VI-SLAM・SfM の姿勢で<br>同じ 3DGS を学習して検証した
+## LiDAR SLAM・VI-SLAM・SfM の姿勢で検証し、<br>ズレを測る評価方法まで
 
 @rsasaki0109
 
