@@ -161,7 +161,7 @@ style: |
 
 ## github.com/rsasaki0109/visloc-rs
 
-ブラウザ（インストール不要）: rsasaki0109.github.io/visloc-rs/splat/（/sfm/・/slam/ も）
+ブラウザ（インストール不要）: rsasaki0109.github.io/visloc-rs/splat/
 `cargo add visloc-rs` / `pip install visloc` / ROS 2 ノード / Docker
 
 <!-- 25秒 / 累計 6:00（7分枠に 1分の余裕） -->
