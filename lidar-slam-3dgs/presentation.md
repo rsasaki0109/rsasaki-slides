@@ -128,7 +128,7 @@ style: |
 
 # LiDAR ならではの上乗せ
 
-**初期化**（別データ: Livox + カメラ、30 視点）
+**初期化**（別データ: Livox + カメラ、30 視点、学習視点の PSNR）
 
 | 初期ガウシアン | PSNR |
 |---|---:|
@@ -136,7 +136,7 @@ style: |
 | **LiDAR 地図点群** | 約 20.5 dB（**+5.5 dB**） |
 | LiDAR + densification | 約 24.8 dB |
 
-**LiDAR 深度で教師あり学習**: 評価視点の深度誤差 **21 m → 0.38 m**
+**LiDAR 深度で教師あり学習**: 学習外 6 視点の深度誤差 **21 m → 0.38 m**
 
 代わりに PSNR −1 dB（近接・高重複な別シーンでは −0.2 dB）
 
@@ -178,6 +178,6 @@ KITTI 2.2 km を 3DGS 化し、レンダ画像の位置推定だけで完走
 
 ## github.com/rsasaki0109/lidar_slam
 
-ブラウザで試せます: rsasaki0109.github.io/lidar_slam
+LiDAR SLAM はブラウザでも動きます: rsasaki0109.github.io/lidar_slam
 
 <!-- 10秒 / 累計 6:20（7分枠に 40秒の余裕） -->

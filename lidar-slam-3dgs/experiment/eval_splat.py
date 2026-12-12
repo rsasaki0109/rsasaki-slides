@@ -5,6 +5,7 @@ Colour: PSNR / SSIM-free L1 vs the photo. Depth: rendered depth (x Sim(3) scale 
 LiDAR scan of that frame projected into the camera: AbsRel median, % within 5 %.
 usage: eval_splat.py DATASET_DIR"""
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -16,7 +17,7 @@ from scipy.spatial.transform import Rotation
 from common import WORK, cam2_calib
 
 D = Path(sys.argv[1])
-B = '/home/user/rsasaki0109/visloc-rs/target/release/examples/gsplat_render_server'
+B = os.environ.get('VISLOC_EXAMPLES', '/home/user/rsasaki0109/visloc-rs/target/release/examples') + '/gsplat_render_server'
 _, T_velo_cam, K, w, h = cam2_calib()
 T_cam_velo = np.linalg.inv(T_velo_cam)
 s = float((D / 'sim3.txt').read_text().split()[0])

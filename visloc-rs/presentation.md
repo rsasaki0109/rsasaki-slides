@@ -60,7 +60,7 @@ style: |
 
 - いつもの構成: COLMAP + gsplat + ORB-SLAM3 + ROS + …
   → **それぞれビルド地獄**、座標系もフォーマットもバラバラ
-- visloc-rs: C++ / OpenCV / CUDA ツールチェーン不要、`cargo build` だけ
+- visloc-rs: C++ / OpenCV / CUDA ツールチェーン不要、Rust だけでビルド
   - GPU は **wgpu** でどの GPU でも、ブラウザ (WASM) でも動く
   - 入出力は **COLMAP 形式**、MIT / Apache-2.0
 - 既存手法（COLMAP, Basalt）は **忠実に移植 → 数値一致を確認 → 改良**
@@ -145,7 +145,7 @@ style: |
 
 - COLMAP CUDA の方が精度が良い EuRoC シーケンスが 3/8
 - ORB-SLAM3 が MH_04, MH_05 で勝つ
-- LaMAria テストセットでは 6 位（Aria 純正 SLAM が上）
+- LaMAria テストセットでは 6 位（Aria 純正 SLAM など 5 手法が上）
 - LiDAR は非対応、Nav2 連携はまだ**シミュレーションのみ**
 
 → 数値はすべて公開データで再現できる形で `docs/results.md` に
@@ -161,7 +161,7 @@ style: |
 
 ## github.com/rsasaki0109/visloc-rs
 
-ブラウザ（インストール不要）: rsasaki0109.github.io/visloc-rs
+ブラウザ（インストール不要）: rsasaki0109.github.io/visloc-rs/splat/（/sfm/・/slam/ も）
 `cargo add visloc-rs` / `pip install visloc` / ROS 2 ノード / Docker
 
 <!-- 25秒 / 累計 6:00（7分枠に 1分の余裕） -->

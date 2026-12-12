@@ -170,6 +170,6 @@ style: |
 
 ## github.com/rsasaki0109/visloc-rs
 
-ブラウザで試せます: rsasaki0109.github.io/visloc-rs
+ブラウザで試せます: rsasaki0109.github.io/visloc-rs/splat/
 
 <!-- 10秒 / 累計 6:00（7分枠に 1分の余裕） -->

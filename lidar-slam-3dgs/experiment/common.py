@@ -1,10 +1,11 @@
 """Shared helpers for the KITTI 0018 pose-source experiment."""
+import os
 from pathlib import Path
 
 import numpy as np
 from scipy.spatial.transform import Rotation, Slerp
 
-WORK = Path('/home/user/work')
+WORK = Path(os.environ.get('STUDY_WORK', '/home/user/work'))
 RAW = WORK / 'kitti_raw/2011_09_30'
 SYNC = RAW / '2011_09_30_drive_0018_sync'
 FRAMES = list(range(2, 399, 2))          # segment a: 199 images, as the earlier comparison
