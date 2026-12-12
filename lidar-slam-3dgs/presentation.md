@@ -32,11 +32,13 @@ style: |
 <!-- _paginate: false -->
 <!-- _header: "" -->
 
-# その PSNR、<br>カメラ姿勢のズレを見逃してます
+# 綺麗な 3DGS でも<br>ロボットの地図には使えないことがある
 
-## LiDAR SLAM・VI-SLAM・SfM の姿勢で<br>同じ 3DGS を学習して検証した
+## カメラ姿勢のズレは PSNR に出ない<br>── LiDAR SLAM・VI-SLAM・SfM で検証
 
 @rsasaki0109
+
+<span class="credit">PSNR = Peak Signal-to-Noise Ratio（ピーク信号対雑音比）: 描画画像と実写真の近さ。高いほど良い</span>
 
 <!-- 15秒 / 累計 0:15 -->
 
