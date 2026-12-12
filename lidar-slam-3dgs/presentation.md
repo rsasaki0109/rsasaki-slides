@@ -46,8 +46,7 @@ style: |
 
 - **佐々木 涼平**（X: @rsasaki010 / GitHub: @rsasaki0109）
 - ロボティクス技術の社会活用が仕事
-- **lidar_slam**（旧 lidar_slam_ros2）作者
-  - rosbag → Autoware で走れる地図、ブラウザでも動く
+- ロボティクス系のオープンソース開発が好き
 
 <!-- 15秒 / 累計 0:30 -->
 
