@@ -38,6 +38,8 @@ style: |
 
 @rsasaki0109
 
+<span class="credit">PSNR = Peak Signal-to-Noise Ratio（ピーク信号対雑音比）: 描画画像と実写真の近さ。高いほど良い</span>
+
 <!-- 15秒 / 累計 0:15 -->
 
 ---
