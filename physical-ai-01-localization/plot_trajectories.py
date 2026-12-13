@@ -32,7 +32,7 @@ kiss = glob.glob(L + 'results/*/bag_poses_tum.txt')[0]
 runs = [
     ('KISS-ICP（LiDAR のみ）', aligned(kiss, True), '#257de0'),
     ('RKO-LIO 本家（LiDAR+IMU）', aligned(L + 'run_rko/None_0/None_0_tum.txt'), '#f47230'),
-    ('lidar_slam 改善後（LiDAR+IMU）', aligned(L + 'run_fork_pure_legacy/odometry_tum.txt'), '#00b894'),
+    ('lidar_slam 改善後（LiDAR+IMU）', aligned('/home/user/work/bisect/run_c05/None_0/None_0_tum.txt'), '#00b894'),
 ]
 G = gt_all.positions_xyz
 

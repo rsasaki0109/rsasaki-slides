@@ -20,7 +20,8 @@ extrinsic_lidar2base_quat_xyzw_xyz:
 - 0.802723995
 imu_frame: ''
 initialization_phase: false
-legacy_voxel_downsample: true
+legacy_voxel_downsample: false
+centered_voxel_downsample: true
 lidar_frame: ''
 max_correspondence_distance: 0.5
 max_expected_jerk: 3.0
