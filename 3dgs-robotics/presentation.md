@@ -34,7 +34,7 @@ style: |
 
 # 綺麗な 3DGS を<br>ロボットが走れる世界にするには
 
-## 360° 動画 1 本から Nav2 が走るまでにハマったこと
+## 360° 動画 1 本から ロボットが自律走行するまでにハマったこと
 
 @rsasaki0109
 
@@ -47,7 +47,7 @@ style: |
 - **佐々木 涼平**（X: @rsasaki010 / GitHub: @rsasaki0109）
 - 仕事はロボティクス関係
 - ロボティクス系のオープンソース開発が好き
-  - visloc-rs（SfM・VI-SLAM・3DGS を Rust で）
+  - visloc-rs（カメラで位置推定・3DGS をする Rust の OSS）
 
 <!-- 15秒 / 累計 0:30 -->
 
@@ -56,7 +56,7 @@ style: |
 # 今日の話
 
 1. 3DGS はロボットの何になる？
-2. 360° 動画 → 3DGS → Nav2 を作った
+2. 360° 動画 → 3DGS → 自律走行を作った
 3. ハマり①: 見た目は同じでも特徴量は違う
 4. ハマり②: 3DGS に「無いもの」を補う
 
@@ -78,11 +78,11 @@ style: |
 
 ---
 
-# 360° 動画 → 3DGS → Nav2
+# 360° 動画 → 3DGS → 自律走行
 
 ![h:400](img/hero_real2sim_street.gif)
 
-<span class="credit">自作 OSS visloc-rs / Footage: OverMaps360 (OverTheReality), CC BY-NC 4.0</span>
+<span class="credit">Nav2 = ROS 2 の自律移動ソフト / 自作 OSS visloc-rs / Footage: OverMaps360 (OverTheReality), CC BY-NC 4.0</span>
 
 <!-- 35秒 / 累計 1:45 / 上が実写、下が 3DGS。後半はロボット視点 -->
 
@@ -92,7 +92,7 @@ style: |
 
 # 中身
 
-1. 360° 動画から **SfM**（カメラの IMU でメートルスケール）
+1. 360° 動画から **SfM** でカメラ位置を推定（カメラ内蔵の IMU でメートルに）
 2. **3DGS** を学習 → シミュレータの「見た目」
 3. 同じデータから **位置推定用の地図** と **占有格子**
 4. ロボットのカメラ画像を 3DGS から描画
@@ -100,6 +100,8 @@ style: |
 
 **121 m の街歩き動画 → CPU 4 コアで約 1 時間 45 分、コマンド 1 発**
 ゴール **4/4**、114 m、画像の **93%** で位置推定成功、接触なし
+
+<span class="credit">SfM（Structure from Motion）= 写真からカメラ位置と 3D 点を推定 / IMU = 加速度・角速度センサ / 占有格子 = 通れる・通れないの 2D 地図</span>
 
 <!-- 40秒 / 累計 2:25 / Nav2 は自己位置推定・経路計画・制御を座標でつなぐ従来型のモジュール構成 -->
 

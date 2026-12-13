@@ -34,7 +34,7 @@ style: |
 
 # ビルド地獄なしで<br>写真から 3DGS まで
 
-## SfM・VI-SLAM・3DGS を<br>Rust でフルスクラッチした visloc-rs
+## カメラの位置推定から 3DGS まで<br>Rust でフルスクラッチした visloc-rs
 
 @rsasaki0109
 
@@ -76,6 +76,8 @@ style: |
   - 入出力は **COLMAP 形式**、MIT / Apache-2.0
 - 既存手法（COLMAP, Basalt）は **忠実に移植 → 数値一致を確認 → 改良**
 
+<span class="credit">COLMAP = 定番の SfM（写真→カメラ位置）/ gsplat = 3DGS 学習 / ORB-SLAM3・Basalt = SLAM（位置と地図を同時推定）</span>
+
 <!-- 45秒 / 累計 1:25 -->
 
 ---
@@ -94,6 +96,8 @@ style: |
   ORB-SLAM3 並み（EuRoC 0.031 m）
 - 森・夜・ドローン・水中で
   **42 run、発散 0**
+
+<span class="credit">VI-SLAM = カメラ + IMU（加速度・角速度センサ）の SLAM</span>
 
 <!-- 50秒 / 累計 2:15 / 左は 5 データセットのフィールド走行。SfM の mapper は 28.4 s vs COLMAP 200.7 s。VI-SLAM は全 11 シーケンス、リアルタイム、ORB-SLAM3 は 0.035 m -->
 
