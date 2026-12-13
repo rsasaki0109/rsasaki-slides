@@ -34,7 +34,7 @@ style: |
 
 # 綺麗な 3DGS でも<br>ロボットの地図には使えないことがある
 
-## カメラ姿勢のズレは、いつもの画質評価では見えない<br>── LiDAR SLAM・VI-SLAM・SfM で検証
+## カメラ姿勢のズレは、いつもの画質評価では見えない<br>── 3 通りの姿勢推定で検証
 
 @rsasaki0109
 
@@ -47,7 +47,7 @@ style: |
 - **佐々木 涼平**（X: @rsasaki010 / GitHub: @rsasaki0109）
 - 仕事はロボティクス関係
 - ロボティクス系のオープンソース開発が好き
-  - lidar_slam / visloc-rs（SfM・VI-SLAM・3DGS を Rust で）
+  - lidar_slam / visloc-rs（ロボットの位置推定と 3DGS の OSS）
 
 <!-- 15秒 / 累計 0:30 -->
 
@@ -83,7 +83,7 @@ style: |
 
 ![h:390](img/hero_self_vs_true.png)
 
-<span class="credit">KITTI raw 0018 (CC BY-NC-SA 3.0)</span>
+<span class="credit">SfM（Structure from Motion）= 写真だけからカメラ位置と 3D 点を推定する方法 / KITTI raw 0018 (CC BY-NC-SA 3.0)</span>
 
 <!-- 40秒 / 累計 1:55 / 評価用に外した写真。ふつうの評価（上）では 22 dB で綺麗。でもロボットが実際にいる位置から描くと（下）崩壊。自己位置推定もシミュレータもこの下の絵を見ることになる -->
 
@@ -100,6 +100,8 @@ style: |
 - 8 枚に 1 枚（25 枚）は学習に使わず、2 通りで描画して評価
   - **自分の姿勢で描画** = ふつうの評価
   - **真の位置で描画** = ロボット・シミュレータが見る絵
+
+<span class="credit">IMU = 加速度・角速度センサ / VI-SLAM = カメラ + IMU で位置と地図を同時に推定 / GPS/INS = GPS と IMU を組み合わせた高精度測位</span>
 
 <!-- 35秒 / 累計 2:30 / 真の位置 = GPS/INS の位置を、学習視点で合わせた相似変換 1 個で 3DGS の座標に移したもの -->
 
