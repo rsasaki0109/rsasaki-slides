@@ -1,0 +1,16 @@
+pid 1.0 0.0 p95 0.995 max 1.341
+pid+ff 1.0 0.0 p95 0.089 max 0.161
+pid 1.0 0.1 p95 1.020 max 1.400
+pid+ff 1.0 0.1 p95 0.140 max 0.252
+pid 1.0 0.2 p95 1.306 max 7.501
+pid+ff 1.0 0.2 LOST
+pid 1.0 0.3 LOST
+pid+ff 1.0 0.3 LOST
+pid 1.5 0.0 p95 1.096 max 1.466
+pid+ff 1.5 0.0 p95 0.134 max 0.216
+pid 1.5 0.1 p95 1.116 max 1.530
+pid+ff 1.5 0.1 p95 0.263 max 0.391
+pid 1.5 0.2 LOST
+pid+ff 1.5 0.2 LOST
+pid 1.5 0.3 LOST
+pid+ff 1.5 0.3 LOST

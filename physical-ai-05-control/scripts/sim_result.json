@@ -1,0 +1,334 @@
+{
+ "tuned": {
+  "pid": [
+   0.1,
+   0.02,
+   0.0,
+   10.0
+  ],
+  "pp": [
+   0.4,
+   2.0
+  ],
+  "mpc": [
+   10.0,
+   10.0,
+   100.0
+  ]
+ },
+ "results": [
+  {
+   "p95": 0.9952954742550769,
+   "max": 1.3406437987283457,
+   "mean": 0.27816672783192953,
+   "lost": false,
+   "steer_rate": 0.035312651997878516,
+   "controller": "pid",
+   "speed": 1.0,
+   "delay": 0.0
+  },
+  {
+   "p95": 0.05773869882253246,
+   "max": 0.12138035295519264,
+   "mean": 0.012908962209599667,
+   "lost": false,
+   "steer_rate": 0.027426149794596847,
+   "controller": "pp",
+   "speed": 1.0,
+   "delay": 0.0
+  },
+  {
+   "p95": 0.01851543854927211,
+   "max": 0.09741686634949294,
+   "mean": 0.004501256142349817,
+   "lost": false,
+   "steer_rate": 0.030153071033360845,
+   "controller": "mpc_blind",
+   "speed": 1.0,
+   "delay": 0.0
+  },
+  {
+   "p95": 0.01851543854927211,
+   "max": 0.09741686634949294,
+   "mean": 0.004501256142349817,
+   "lost": false,
+   "steer_rate": 0.030153071033360845,
+   "controller": "mpc_aware",
+   "speed": 1.0,
+   "delay": 0.0
+  },
+  {
+   "p95": 1.0202348610089413,
+   "max": 1.4002719587466195,
+   "mean": 0.2802158647624842,
+   "lost": false,
+   "steer_rate": 0.04014507428853052,
+   "controller": "pid",
+   "speed": 1.0,
+   "delay": 0.1
+  },
+  {
+   "p95": 0.04840589087329181,
+   "max": 0.10944994581605123,
+   "mean": 0.010859350210215021,
+   "lost": false,
+   "steer_rate": 0.029817949526180835,
+   "controller": "pp",
+   "speed": 1.0,
+   "delay": 0.1
+  },
+  {
+   "p95": 0.03569186675375852,
+   "max": 0.12505601107635317,
+   "mean": 0.008909455558313193,
+   "lost": false,
+   "steer_rate": 0.03704738669675083,
+   "controller": "mpc_blind",
+   "speed": 1.0,
+   "delay": 0.1
+  },
+  {
+   "p95": 0.02666330990696198,
+   "max": 0.10798032901095445,
+   "mean": 0.005707739883275726,
+   "lost": false,
+   "steer_rate": 0.03172765253614579,
+   "controller": "mpc_aware",
+   "speed": 1.0,
+   "delay": 0.1
+  },
+  {
+   "p95": 1.3060631418237358,
+   "max": 7.50063543080713,
+   "mean": 0.468899406101623,
+   "lost": false,
+   "steer_rate": 0.12077008760101281,
+   "controller": "pid",
+   "speed": 1.0,
+   "delay": 0.2
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pp",
+   "speed": 1.0,
+   "delay": 0.2
+  },
+  {
+   "p95": 8.595337977703124,
+   "max": 9.970024115883458,
+   "mean": 3.824560055686487,
+   "lost": false,
+   "steer_rate": 0.49801205061676307,
+   "controller": "mpc_blind",
+   "speed": 1.0,
+   "delay": 0.2
+  },
+  {
+   "p95": 0.02702265783886059,
+   "max": 0.11986481180645109,
+   "mean": 0.006523856611287363,
+   "lost": false,
+   "steer_rate": 0.033497297772233335,
+   "controller": "mpc_aware",
+   "speed": 1.0,
+   "delay": 0.2
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pid",
+   "speed": 1.0,
+   "delay": 0.3
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pp",
+   "speed": 1.0,
+   "delay": 0.3
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "mpc_blind",
+   "speed": 1.0,
+   "delay": 0.3
+  },
+  {
+   "p95": 0.03311676541413034,
+   "max": 0.13292270099006245,
+   "mean": 0.007922409533315853,
+   "lost": false,
+   "steer_rate": 0.036442045647600826,
+   "controller": "mpc_aware",
+   "speed": 1.0,
+   "delay": 0.3
+  },
+  {
+   "p95": 1.0956956739556813,
+   "max": 1.4663096316416038,
+   "mean": 0.33376698289737194,
+   "lost": false,
+   "steer_rate": 0.050321602286174286,
+   "controller": "pid",
+   "speed": 1.5,
+   "delay": 0.0
+  },
+  {
+   "p95": 0.08423590250485048,
+   "max": 0.1697036096854401,
+   "mean": 0.02062439445796407,
+   "lost": false,
+   "steer_rate": 0.03658018384328951,
+   "controller": "pp",
+   "speed": 1.5,
+   "delay": 0.0
+  },
+  {
+   "p95": 0.022145853171203954,
+   "max": 0.07729888424853962,
+   "mean": 0.005913441448221802,
+   "lost": false,
+   "steer_rate": 0.0430824792153957,
+   "controller": "mpc_blind",
+   "speed": 1.5,
+   "delay": 0.0
+  },
+  {
+   "p95": 0.022145853171203954,
+   "max": 0.07729888424853962,
+   "mean": 0.005913441448221802,
+   "lost": false,
+   "steer_rate": 0.0430824792153957,
+   "controller": "mpc_aware",
+   "speed": 1.5,
+   "delay": 0.0
+  },
+  {
+   "p95": 1.1156726918628834,
+   "max": 1.5296812018368908,
+   "mean": 0.3386554950937482,
+   "lost": false,
+   "steer_rate": 0.10210683608234576,
+   "controller": "pid",
+   "speed": 1.5,
+   "delay": 0.1
+  },
+  {
+   "p95": 0.07602217972201776,
+   "max": 0.1562081162600346,
+   "mean": 0.023099528900629145,
+   "lost": false,
+   "steer_rate": 0.04326305261267843,
+   "controller": "pp",
+   "speed": 1.5,
+   "delay": 0.1
+  },
+  {
+   "p95": 2.7055667137621326,
+   "max": 3.5028977293802575,
+   "mean": 0.7487895052471805,
+   "lost": false,
+   "steer_rate": 0.3544732437949522,
+   "controller": "mpc_blind",
+   "speed": 1.5,
+   "delay": 0.1
+  },
+  {
+   "p95": 0.025394158010457107,
+   "max": 0.08668056582214075,
+   "mean": 0.006918323280348751,
+   "lost": false,
+   "steer_rate": 0.04675514828229123,
+   "controller": "mpc_aware",
+   "speed": 1.5,
+   "delay": 0.1
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pid",
+   "speed": 1.5,
+   "delay": 0.2
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pp",
+   "speed": 1.5,
+   "delay": 0.2
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "mpc_blind",
+   "speed": 1.5,
+   "delay": 0.2
+  },
+  {
+   "p95": 0.03209449133570877,
+   "max": 0.08959049376449749,
+   "mean": 0.009780196221395443,
+   "lost": false,
+   "steer_rate": 0.06471953829893677,
+   "controller": "mpc_aware",
+   "speed": 1.5,
+   "delay": 0.2
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pid",
+   "speed": 1.5,
+   "delay": 0.3
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "pp",
+   "speed": 1.5,
+   "delay": 0.3
+  },
+  {
+   "p95": Infinity,
+   "max": Infinity,
+   "lost": true,
+   "steer_rate": NaN,
+   "controller": "mpc_blind",
+   "speed": 1.5,
+   "delay": 0.3
+  },
+  {
+   "p95": 0.1231327136838337,
+   "max": 0.28540257662426943,
+   "mean": 0.03465461548204146,
+   "lost": false,
+   "steer_rate": 0.15831401650359936,
+   "controller": "mpc_aware",
+   "speed": 1.5,
+   "delay": 0.3
+  }
+ ],
+ "route_m": 2204.5,
+ "mean_speed_mps": 8.709884021872247,
+ "max_lat_acc": 2.2957793051209467
+}
