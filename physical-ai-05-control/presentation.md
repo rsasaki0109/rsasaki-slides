@@ -22,6 +22,21 @@ style: |
   table {
     font-size: 0.85em;
   }
+  .series {
+    display: inline-block;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #fff;
+    background: #1f6feb;
+    padding: 0.15em 0.8em;
+    border-radius: 0.4em;
+    margin-bottom: 0.4em;
+  }
+  .series small {
+    font-size: 0.6em;
+    font-weight: normal;
+    margin-right: 0.6em;
+  }
   .credit {
     font-size: 0.5em;
     color: #888;
@@ -31,6 +46,8 @@ style: |
 <!-- _class: lead -->
 <!-- _paginate: false -->
 <!-- _header: "" -->
+
+<div class="series"><small>フィジカル AI 勉強会 #5</small>制御編</div>
 
 # 上手な制御は、自分の体の<br>遅さを知っている
 
