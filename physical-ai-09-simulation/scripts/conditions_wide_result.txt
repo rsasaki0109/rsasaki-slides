@@ -1,0 +1,13 @@
+rl_wide 平地             fell  0/20  speed 0.01
+rl_wide 上り坂 8°         fell  0/20  speed -0.00
+rl_wide 下り坂 8°         fell  0/20  speed 0.02
+rl_wide でこぼこ 3 cm      fell  0/20  speed 0.01
+rl_wide 滑る床 (摩擦 0.3)   fell  0/20  speed 0.01
+rl_wide 荷物 +2 kg       fell  0/20  speed 0.00
+rl_wide 押される 30 N      fell  0/20  speed 0.01
+rl_wide 遅れ 0.04 秒      fell  0/20  speed 0.01
+rl_wide モーター 8 割       fell  0/20  speed 0.00
+rl_wide 上り坂 15°        fell  0/20  speed -0.01
+rl_wide でこぼこ 6 cm      fell  0/20  speed 0.00
+rl_wide 荷物 +4 kg       fell  0/20  speed 0.00
+rl_wide 押される 60 N      fell 14/20  speed 0.01
