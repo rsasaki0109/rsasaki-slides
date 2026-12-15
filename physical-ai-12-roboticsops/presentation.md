@@ -45,7 +45,7 @@ style: |
 
 # 自己紹介
 
-- **佐々木 涼平**（X: @rsasaki010 / GitHub: @rsasaki0109）
+- **佐々木 涼平**（X / GitHub: @rsasaki0109）
 - 仕事はロボティクス関係
 - ロボティクス系のオープンソース開発が好き
   - lidar_slam（レーザーで地図と位置を作る OSS）
