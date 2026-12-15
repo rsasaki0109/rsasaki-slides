@@ -1,0 +1,25 @@
+A 学習に使った形だけ    learned 98%  rule 96%  (n=450)
+A 全部の形         learned 95%  rule 90%  (n=900)
+A 学習していない形だけ   learned 92%  rule 85%  (n=450)
+A L 字だけ        learned 97%  rule 61%  (n=150)
+A 楕円体だけ        learned 86%  rule 99%  (n=150)
+B k= 10  measured 95% range 70%-100%  (all 900: 88.1%)
+B k= 20  measured 95% range 75%-100%  (all 900: 88.1%)
+B k= 50  measured 95% range 78%-96%  (all 900: 88.1%)
+B k=100  measured 95% range 81%-94%  (all 900: 88.1%)
+B k=300  measured 95% range 84%-92%  (all 900: 88.1%)
+C best of  1 runs of 10: median 90%, reports 100% in 28% of cases
+C best of  3 runs of 10: median 100%, reports 100% in 64% of cases
+C best of  5 runs of 10: median 100%, reports 100% in 80% of cases
+C best of 10 runs of 10: median 100%, reports 100% in 96% of cases
+D k= 10 each: rule looks better 18%, tie 26%
+D k= 20 each: rule looks better 16%, tie 15%
+D k= 50 each: rule looks better 9%, tie 6%
+D k=100 each: rule looks better 4%, tie 2%
+D k=300 each: rule looks better 0%, tie 0%
+E 0 failures in   10: failure rate could still be up to 25.89% (rule of three: 30.00%)
+E 0 failures in   20: failure rate could still be up to 13.91% (rule of three: 15.00%)
+E 0 failures in  100: failure rate could still be up to 2.95% (rule of three: 3.00%)
+E 0 failures in  300: failure rate could still be up to 0.99% (rule of three: 1.00%)
+E 0 failures in 1000: failure rate could still be up to 0.30% (rule of three: 0.30%)
+E 0 failures in 3000: failure rate could still be up to 0.10% (rule of three: 0.10%)

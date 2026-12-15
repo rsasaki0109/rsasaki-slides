@@ -1,0 +1,4 @@
+rl_random 押される 30 N    first 20: 0/20   all: 0/1000 (0.0%)
+rl_random 滑る床 (摩擦 0.3) first 20: 0/20   all: 0/1000 (0.0%)
+rl_flat   押される 30 N    first 20: 0/20   all: 64/1000 (6.4%)
+hand      押される 30 N    first 20: 0/20   all: 0/1000 (0.0%)
