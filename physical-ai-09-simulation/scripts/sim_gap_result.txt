@@ -1,0 +1,27 @@
+hand      そのまま                   fell  0/20  speed 0.30
+hand      計算の刻み 2→5 ms           fell  0/20  speed 0.29
+hand      地面が柔らかい                fell 20/20  speed nan
+hand      関節の摩擦 3 倍              fell  0/20  speed 0.33
+hand      関節の摩擦なし                fell  0/20  speed -0.04
+hand      モーターが柔らかい (kp 半分)      fell  0/20  speed 0.28
+hand      体の重心 3 cm 後ろ           fell  0/20  speed 0.30
+hand      傾きセンサにノイズ              fell  0/20  speed 0.30
+hand      センサが 0.02 秒遅れ          fell  0/20  speed 0.36
+rl_flat   そのまま                   fell  0/20  speed 0.29
+rl_flat   計算の刻み 2→5 ms           fell  0/20  speed 0.30
+rl_flat   地面が柔らかい                fell  0/20  speed 0.27
+rl_flat   関節の摩擦 3 倍              fell  0/20  speed 0.26
+rl_flat   関節の摩擦なし                fell 20/20  speed nan
+rl_flat   モーターが柔らかい (kp 半分)      fell  0/20  speed 0.27
+rl_flat   体の重心 3 cm 後ろ           fell  0/20  speed 0.29
+rl_flat   傾きセンサにノイズ              fell  0/20  speed 0.19
+rl_flat   センサが 0.02 秒遅れ          fell 20/20  speed nan
+rl_random そのまま                   fell  0/20  speed 0.21
+rl_random 計算の刻み 2→5 ms           fell  0/20  speed 0.26
+rl_random 地面が柔らかい                fell  0/20  speed 0.02
+rl_random 関節の摩擦 3 倍              fell  0/20  speed 0.00
+rl_random 関節の摩擦なし                fell 20/20  speed nan
+rl_random モーターが柔らかい (kp 半分)      fell  0/20  speed 0.00
+rl_random 体の重心 3 cm 後ろ           fell  0/20  speed 0.21
+rl_random 傾きセンサにノイズ              fell  0/20  speed 0.20
+rl_random センサが 0.02 秒遅れ          fell  0/20  speed 0.01

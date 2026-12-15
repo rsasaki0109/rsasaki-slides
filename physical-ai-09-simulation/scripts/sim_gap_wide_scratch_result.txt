@@ -1,0 +1,9 @@
+rl_wide_scratch   そのまま                   fell  0/20  speed 0.00
+rl_wide_scratch   計算の刻み 2→5 ms           fell  0/20  speed -0.00
+rl_wide_scratch   地面が柔らかい                fell  0/20  speed 0.01
+rl_wide_scratch   関節の摩擦 3 倍              fell  0/20  speed -0.01
+rl_wide_scratch   関節の摩擦なし                fell 20/20  speed nan
+rl_wide_scratch   モーターが柔らかい (kp 半分)      fell  0/20  speed -0.01
+rl_wide_scratch   体の重心 3 cm 後ろ           fell  0/20  speed 0.00
+rl_wide_scratch   傾きセンサにノイズ              fell  3/20  speed 0.00
+rl_wide_scratch   センサが 0.02 秒遅れ          fell  0/20  speed -0.00

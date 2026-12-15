@@ -10,6 +10,10 @@ Measurement: likelihood field (distance to nearest obstacle cell, capped 2 m),
 Metrics per run: scans until the estimate is within 2 m and stays; whether it
 settled at a wrong place (cloud < 3 m wide, > 5 m from truth at the end).
 
+With SCAN_SOURCE=sim (used in #9), the localization scans are replaced by scans a
+simulator would give: rays cast in the same obstacle grid from the true pose (720 directions,
+2.5-30 m, range noise 2 cm). Everything else is identical.
+
 usage: pf.py <raw_dir> <poses_05.txt> <out.json>
 """
 import glob
@@ -92,6 +96,23 @@ rij = np.floor((route - lo) / RES).astype(int)
 road[rij[:, 0], rij[:, 1]] = True
 road = distance_transform_edt(~road) * RES < 3.0
 road_cells = np.argwhere(road)
+if os.environ.get("SCAN_SOURCE") == "sim":
+    rng0 = np.random.default_rng(123)
+    ang = np.linspace(-np.pi, np.pi, 720, endpoint=False)
+    rr = np.arange(2.5, 30.0, 0.1)
+    for k in loc_frames:
+        pose = pose2d(k)
+        loc = np.stack([np.outer(np.sin(ang), rr), np.outer(np.cos(ang), rr)], -1)  # (720, R, 2) x right, z fwd
+        w = to_world(loc.reshape(-1, 2), pose).reshape(len(ang), len(rr), 2)
+        ij_ = np.floor((w - lo) / RES).astype(int)
+        inside = (ij_[..., 0] >= 0) & (ij_[..., 0] < shape[0]) & (ij_[..., 1] >= 0) & (ij_[..., 1] < shape[1])
+        hit = np.zeros(inside.shape, bool)
+        hit[inside] = occ[ij_[..., 0][inside], ij_[..., 1][inside]]
+        first = np.where(hit.any(1), hit.argmax(1), -1)
+        r_hit = rr[first[first >= 0]] + rng0.normal(0, 0.02, (first >= 0).sum())
+        a_hit = ang[first >= 0]
+        scans[k] = np.stack([r_hit * np.sin(a_hit), r_hit * np.cos(a_hit)], 1)
+    print("simulated scans: mean points", np.mean([len(scans[k]) for k in loc_frames]))
 print("map", shape, "road cells", len(road_cells), "area m2 %.0f" % (len(road_cells) * RES * RES))
 
 
