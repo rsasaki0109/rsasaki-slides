@@ -32,7 +32,8 @@ kiss = glob.glob(L + 'results/*/bag_poses_tum.txt')[0]
 runs = [
     ('KISS-ICP（LiDAR のみ）', aligned(kiss, True), '#257de0'),
     ('RKO-LIO 本家（LiDAR+IMU）', aligned(L + 'run_rko/None_0/None_0_tum.txt'), '#f47230'),
-    ('lidar_slam（LiDAR+IMU）', aligned('/home/user/work/deskew/az_cw_05/odometry_tum.txt'), '#00b894'),
+    ('lidar_slam（LiDAR+IMU）', aligned('/home/user/work/dist/first_05_v1.0/odometry_tum.txt'), '#00b894'),
+    ('lidar_slam 来た道に気づく（ループ閉じ込み）', aligned('/home/user/work/dist/map05_first/trajectory_optimized.tum'), '#6a4ce2'),
 ]
 G = gt_all.positions_xyz
 
