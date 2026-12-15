@@ -1,0 +1,63 @@
+{
+ "repeat0": {
+  "change": {},
+  "wall_s": 145.3180546760559,
+  "eval": [
+   "ops_repeat0                  poses   1101  APE rmse    0.483 m  max    0.873 m  t_rel 0.660 %"
+  ]
+ },
+ "voxel0.9": {
+  "change": {
+   "voxel_size": 0.9
+  },
+  "wall_s": 26.157098531723022,
+  "eval": [
+   "ops_voxel0.9                 poses   1101  APE rmse    0.514 m  max    0.965 m  t_rel 0.685 %"
+  ]
+ },
+ "voxel1.1": {
+  "change": {
+   "voxel_size": 1.1
+  },
+  "wall_s": 22.976678133010864,
+  "eval": [
+   "ops_voxel1.1                 poses   1101  APE rmse    0.553 m  max    0.957 m  t_rel 0.681 %"
+  ]
+ },
+ "corr0.45": {
+  "change": {
+   "max_correspondence_distance": 0.45
+  },
+  "wall_s": 22.849318981170654,
+  "eval": [
+   "ops_corr0.45                 poses   1101  APE rmse    0.455 m  max    0.823 m  t_rel 0.651 %"
+  ]
+ },
+ "corr0.55": {
+  "change": {
+   "max_correspondence_distance": 0.55
+  },
+  "wall_s": 20.192339420318604,
+  "eval": [
+   "ops_corr0.55                 poses   1101  APE rmse    0.477 m  max    0.845 m  t_rel 0.652 %"
+  ]
+ },
+ "iter50": {
+  "change": {
+   "max_iterations": 50
+  },
+  "wall_s": 22.698712825775146,
+  "eval": [
+   "ops_iter50                   poses   1101  APE rmse    0.483 m  max    0.873 m  t_rel 0.660 %"
+  ]
+ },
+ "minrange1.5": {
+  "change": {
+   "min_range": 1.5
+  },
+  "wall_s": 25.1747829914093,
+  "eval": [
+   "ops_minrange1.5              poses   1101  APE rmse    0.484 m  max    0.889 m  t_rel 0.658 %"
+  ]
+ }
+}

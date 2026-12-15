@@ -1,0 +1,974 @@
+{
+"model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+"summary": {
+"colour": 0.9,
+"shape": 0.65,
+"colour+shape": 0.55,
+"left/right": 0.75,
+"near/far": 0.45,
+"size": 0.3
+},
+"sec_per_query": 40.92288972735405,
+"results": [
+{
+"scene": 47,
+"type": "colour",
+"text": "the white object",
+"target": 2,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 124,
+"type": "colour",
+"text": "the yellow object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 4,
+"type": "colour",
+"text": "the blue object",
+"target": 3,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 51,
+"type": "colour",
+"text": "the red object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 23,
+"type": "colour",
+"text": "the red object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 141,
+"type": "colour",
+"text": "the yellow object",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 87,
+"type": "colour",
+"text": "the red object",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 182,
+"type": "colour",
+"text": "the yellow object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 11,
+"type": "colour",
+"text": "the red object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 79,
+"type": "colour",
+"text": "the white object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 181,
+"type": "colour",
+"text": "the white object",
+"target": 1,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 94,
+"type": "colour",
+"text": "the red object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 166,
+"type": "colour",
+"text": "the white object",
+"target": 2,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 156,
+"type": "colour",
+"text": "the blue object",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 5,
+"type": "colour",
+"text": "the blue object",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 159,
+"type": "colour",
+"text": "the red object",
+"target": 1,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 55,
+"type": "colour",
+"text": "the green object",
+"target": 2,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 75,
+"type": "colour",
+"text": "the blue object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 48,
+"type": "colour",
+"text": "the blue object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 105,
+"type": "colour",
+"text": "the green object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 186,
+"type": "shape",
+"text": "the box",
+"target": 2,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 146,
+"type": "shape",
+"text": "the cylinder",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 50,
+"type": "shape",
+"text": "the ball",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 52,
+"type": "shape",
+"text": "the capsule",
+"target": 2,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 190,
+"type": "shape",
+"text": "the box",
+"target": 0,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 46,
+"type": "shape",
+"text": "the capsule",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 147,
+"type": "shape",
+"text": "the ball",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 22,
+"type": "shape",
+"text": "the ball",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 19,
+"type": "shape",
+"text": "the box",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 110,
+"type": "shape",
+"text": "the capsule",
+"target": 2,
+"pred": 0,
+"answer": " 1."
+},
+{
+"scene": 12,
+"type": "shape",
+"text": "the cylinder",
+"target": 0,
+"pred": 0,
+"answer": " 1."
+},
+{
+"scene": 148,
+"type": "shape",
+"text": "the ball",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 94,
+"type": "shape",
+"text": "the ball",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 32,
+"type": "shape",
+"text": "the cylinder",
+"target": 1,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 91,
+"type": "shape",
+"text": "the ball",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 2,
+"type": "shape",
+"text": "the box",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 50,
+"type": "shape",
+"text": "the cylinder",
+"target": 1,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 150,
+"type": "shape",
+"text": "the cylinder",
+"target": 2,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 191,
+"type": "shape",
+"text": "the cylinder",
+"target": 1,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 59,
+"type": "shape",
+"text": "the cylinder",
+"target": 2,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 134,
+"type": "colour+shape",
+"text": "the green ball",
+"target": 0,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 150,
+"type": "colour+shape",
+"text": "the yellow ball",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 118,
+"type": "colour+shape",
+"text": "the yellow cylinder",
+"target": 1,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 106,
+"type": "colour+shape",
+"text": "the green cylinder",
+"target": 3,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 136,
+"type": "colour+shape",
+"text": "the green ball",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 41,
+"type": "colour+shape",
+"text": "the white cylinder",
+"target": 0,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 78,
+"type": "colour+shape",
+"text": "the yellow ball",
+"target": 2,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 64,
+"type": "colour+shape",
+"text": "the red cylinder",
+"target": 1,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 148,
+"type": "colour+shape",
+"text": "the red box",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 120,
+"type": "colour+shape",
+"text": "the yellow box",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 147,
+"type": "colour+shape",
+"text": "the red capsule",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 56,
+"type": "colour+shape",
+"text": "the yellow box",
+"target": 0,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 89,
+"type": "colour+shape",
+"text": "the red ball",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 197,
+"type": "colour+shape",
+"text": "the green capsule",
+"target": 0,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 189,
+"type": "colour+shape",
+"text": "the yellow capsule",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 119,
+"type": "colour+shape",
+"text": "the red box",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 154,
+"type": "colour+shape",
+"text": "the white capsule",
+"target": 3,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 20,
+"type": "colour+shape",
+"text": "the blue capsule",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 109,
+"type": "colour+shape",
+"text": "the blue box",
+"target": 0,
+"pred": 0,
+"answer": " 1."
+},
+{
+"scene": 79,
+"type": "colour+shape",
+"text": "the yellow capsule",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 91,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 2,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 123,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 57,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 162,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 171,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 57,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 194,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 2,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 48,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 174,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 2,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 164,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 2,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 128,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 0,
+"pred": 0,
+"answer": " 1."
+},
+{
+"scene": 144,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 0,
+"pred": 0,
+"answer": " 1."
+},
+{
+"scene": 50,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 1,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 163,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 3,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 101,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 1,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 106,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 1,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 143,
+"type": "left/right",
+"text": "the rightmost object",
+"target": 2,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 133,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 44,
+"type": "left/right",
+"text": "the leftmost object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 42,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 89,
+"type": "near/far",
+"text": "the object farthest from the robot",
+"target": 2,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 130,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 165,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 1,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 170,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 166,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 151,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 3,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 145,
+"type": "near/far",
+"text": "the object farthest from the robot",
+"target": 3,
+"pred": 2,
+"answer": " 3."
+},
+{
+"scene": 15,
+"type": "near/far",
+"text": "the object farthest from the robot",
+"target": 1,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 152,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 16,
+"type": "near/far",
+"text": "the object farthest from the robot",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 51,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 35,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 66,
+"type": "near/far",
+"text": "the object farthest from the robot",
+"target": 3,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 171,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 174,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 3,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 122,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 3,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 163,
+"type": "near/far",
+"text": "the object farthest from the robot",
+"target": 2,
+"pred": 3,
+"answer": " 4."
+},
+{
+"scene": 48,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 2,
+"pred": 2,
+"answer": " 3"
+},
+{
+"scene": 86,
+"type": "near/far",
+"text": "the object closest to the robot",
+"target": 3,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 31,
+"type": "size",
+"text": "the smallest object",
+"target": 3,
+"pred": 1,
+"answer": " 2."
+},
+{
+"scene": 169,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 93,
+"type": "size",
+"text": "the biggest object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 61,
+"type": "size",
+"text": "the smallest object",
+"target": 0,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 16,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 193,
+"type": "size",
+"text": "the biggest object",
+"target": 3,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 66,
+"type": "size",
+"text": "the smallest object",
+"target": 2,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 121,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 1,
+"answer": " 2"
+},
+{
+"scene": 80,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 107,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 171,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 114,
+"type": "size",
+"text": "the biggest object",
+"target": 1,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 133,
+"type": "size",
+"text": "the smallest object",
+"target": 2,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 52,
+"type": "size",
+"text": "the biggest object",
+"target": 2,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 68,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 177,
+"type": "size",
+"text": "the smallest object",
+"target": 3,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 138,
+"type": "size",
+"text": "the smallest object",
+"target": 0,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 191,
+"type": "size",
+"text": "the smallest object",
+"target": 1,
+"pred": 0,
+"answer": " 1"
+},
+{
+"scene": 158,
+"type": "size",
+"text": "the biggest object",
+"target": 1,
+"pred": 3,
+"answer": " 4"
+},
+{
+"scene": 2,
+"type": "size",
+"text": "the smallest object",
+"target": 0,
+"pred": 0,
+"answer": " 1."
+}
+]
+}

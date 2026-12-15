@@ -1,0 +1,12 @@
+repeat0 436s ops_repeat0                  poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+repeat1 58s ops_repeat1                  poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+repeat2 60s ops_repeat2                  poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+threads4_0 47s ops_threads4_0               poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+threads4_1 50s ops_threads4_1               poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+threads4_2 45s ops_threads4_2               poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+voxel0.9 60s ops_voxel0.9                 poses   2745  APE rmse    2.800 m  max    8.312 m  t_rel 0.907 %
+voxel1.1 52s ops_voxel1.1                 poses   2745  APE rmse    2.345 m  max    6.615 m  t_rel 0.829 %
+corr0.45 54s ops_corr0.45                 poses   2745  APE rmse    2.607 m  max    7.615 m  t_rel 0.877 %
+corr0.55 62s ops_corr0.55                 poses   2745  APE rmse    2.771 m  max    7.565 m  t_rel 0.892 %
+iter50 67s ops_iter50                   poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %
+minrange1.5 63s ops_minrange1.5              poses   2745  APE rmse    2.638 m  max    7.066 m  t_rel 0.873 %
