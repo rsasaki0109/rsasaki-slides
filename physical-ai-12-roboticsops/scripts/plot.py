@@ -1,6 +1,9 @@
 """Figure: how much each "harmless" parameter change moved the error, on KITTI 05 and 07.
 
 usage: plot.py ops_kitti05.txt ops_kitti07.txt out.png
+
+The txt files keep APE to 3 decimals, so a change can print 1 point off the slide
+(07, voxel 1.1 m: +14% here, +15% from the full-precision errors in plot_figures.py).
 """
 import re
 import sys
