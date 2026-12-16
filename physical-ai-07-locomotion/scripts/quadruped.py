@@ -23,7 +23,10 @@ LEGS = ["FL", "FR", "RL", "RR"]
 CTRL_DT = 0.02
 GAIT_HZ = 2.0                              # rhythm signal given to the learned policy (a clock)
 SIM_DT = 0.002
-HF_N, HF_SIZE = 400, 5.0                   # height field cells (2.5 cm) and half size (m)
+# Height field: 2.5 cm cells. Half size 10 m so that a robot walking 20 s at ~0.35 m/s stays on the
+# bumps (with the earlier 5 m the robot walked off the edge at x = 5 m and dropped, which was counted
+# as a fall; the saved policies were trained with that 5 m field).
+HF_N, HF_SIZE = 800, 10.0
 
 
 def model_xml():

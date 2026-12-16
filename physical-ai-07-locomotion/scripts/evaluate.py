@@ -1,6 +1,7 @@
 """Evaluate walking controllers under different conditions: fall rate and speed over 20 s.
 
-usage: evaluate.py <flat_policy_dir> <random_policy_dir> <out.json>
+usage: evaluate.py <flat_policy_dir> <random_policy_dir> <out.json> [previous_result.json]
+With a previous result, its hand-designed gait parameters are reused instead of re-tuning.
 Controllers: the hand-designed trot (tuned on flat ground here first), PPO trained on flat
 ground, PPO trained with randomized conditions.
 """
@@ -82,7 +83,7 @@ def job(args):
 
 
 if __name__ == "__main__":
-    hand = tune_hand()
+    hand = json.load(open(sys.argv[4]))["hand_params"] if len(sys.argv) > 4 else tune_hand()
     print("hand gait", hand, flush=True)
     jobs = [(c, k, 7000 + s) for c in ("hand", "rl_flat", "rl_random") for k in CONDS for s in range(N_EP)]
     with mp.get_context("spawn").Pool(4, initializer=init, initargs=((sys.argv[1], sys.argv[2]), hand)) as pool:
