@@ -5,7 +5,7 @@ revisit. For every obstacle cell of A (seen in >= 2 first-pass scans) near a
 revisited stretch, ask the revisit scans: is the cell now seen through (a beam in
 that direction ends >= 1 m behind it)? Those obstacles are gone. Symmetric for B.
 
-usage: stale_map.py <map.npz> <raw_dir> <poses_05.txt>
+usage: stale_map.py <map.npz> <raw_dir> <poses_05.txt>   (writes stale_result.json)
 """
 import glob
 import os
@@ -63,12 +63,33 @@ def seen_through(cells, scan_set, nbins=720):
     return through, observed
 
 
-for label, src, dst in [("first-pass obstacles gone on the revisit", first, second),
-                        ("revisit obstacles not there on the first pass", second, first)]:
+def changed(src, dst):
+    """share of src's obstacle cells (near dst's route) that dst's beams pass through"""
     cells = occupied(src)
     xy = (np.stack([cells // shape[1], cells % shape[1]], 1) + 0.5) * res + lo
     dmin = np.min(np.linalg.norm(xy[:, None, :] - route[dst][None, :, :], axis=2), axis=1)
     cells = cells[dmin < 15]
     th, ob = seen_through(cells, dst)
-    print(f"{label}: {th[ob].mean():.3f} of {ob.sum()} observed cells ({ob.sum() * res * res:.0f} m2)")
+    return float(th[ob].mean()), int(ob.sum())
+
+
+# naive: all first-pass scans vs all revisit scans (more scans on one side -> more "changes")
+for label, src, dst in [("first-pass obstacles gone on the revisit", first, second),
+                        ("revisit obstacles not there on the first pass", second, first)]:
+    r, n = changed(src, dst)
+    print(f"{label}: {r:.3f} of {n} observed cells ({n * res * res:.0f} m2)")
+
+# like with like: split each pass into alternating scans (A0/A1, B0/B1) so every comparison
+# uses half a pass against half a pass. Across passes = change + noise, within a pass = noise only.
+A = [first[0::2], first[1::2]]; B = [second[0::2], second[1::2]]
+res_split = {"across": {}, "within": {}}
+for i in (0, 1):
+    for j in (0, 1):
+        res_split["across"][f"A{i} vs B{j}"] = changed(A[i], B[j])[0]
+for name, X, Y in [("A0 vs A1", A[0], A[1]), ("A1 vs A0", A[1], A[0]), ("B0 vs B1", B[0], B[1]), ("B1 vs B0", B[1], B[0])]:
+    res_split["within"][name] = changed(X, Y)[0]
+for k, v in res_split.items():
+    print(k, {a: round(b, 3) for a, b in v.items()})
+import json
+json.dump(res_split, open("stale_result.json", "w"), indent=1)
 np.save("pairs.npy", np.array(pairs))
