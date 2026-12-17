@@ -1,0 +1,40 @@
+hand gait [3.0, 0.15, 0.6, 0.5, 0.0]
+hand      平地             fell  0/20  speed 0.30
+hand      上り坂 8°         fell 20/20  speed nan
+hand      下り坂 8°         fell  0/20  speed 0.24
+hand      でこぼこ 3 cm      fell  0/20  speed 0.33
+hand      滑る床 (摩擦 0.3)   fell  0/20  speed 0.30
+hand      荷物 +2 kg       fell  0/20  speed 0.32
+hand      押される 30 N      fell  0/20  speed 0.30
+hand      遅れ 0.04 秒      fell  0/20  speed 0.36
+hand      モーター 8 割       fell  0/20  speed 0.34
+hand      上り坂 15°        fell 20/20  speed nan
+hand      でこぼこ 6 cm      fell  7/20  speed 0.18
+hand      荷物 +4 kg       fell  0/20  speed 0.30
+hand      押される 60 N      fell  0/20  speed 0.27
+rl_flat   平地             fell  0/20  speed 0.29
+rl_flat   上り坂 8°         fell  0/20  speed 0.24
+rl_flat   下り坂 8°         fell  0/20  speed 0.33
+rl_flat   でこぼこ 3 cm      fell  1/20  speed 0.28
+rl_flat   滑る床 (摩擦 0.3)   fell  0/20  speed 0.29
+rl_flat   荷物 +2 kg       fell  0/20  speed 0.29
+rl_flat   押される 30 N      fell  0/20  speed 0.29
+rl_flat   遅れ 0.04 秒      fell 20/20  speed nan
+rl_flat   モーター 8 割       fell  0/20  speed 0.29
+rl_flat   上り坂 15°        fell  0/20  speed -0.10
+rl_flat   でこぼこ 6 cm      fell  9/20  speed 0.11
+rl_flat   荷物 +4 kg       fell  0/20  speed 0.29
+rl_flat   押される 60 N      fell 18/20  speed 0.28
+rl_random 平地             fell  0/20  speed 0.21
+rl_random 上り坂 8°         fell  0/20  speed -0.05
+rl_random 下り坂 8°         fell  0/20  speed 0.30
+rl_random でこぼこ 3 cm      fell  0/20  speed 0.21
+rl_random 滑る床 (摩擦 0.3)   fell  0/20  speed 0.21
+rl_random 荷物 +2 kg       fell  0/20  speed 0.21
+rl_random 押される 30 N      fell  0/20  speed 0.19
+rl_random 遅れ 0.04 秒      fell  0/20  speed 0.17
+rl_random モーター 8 割       fell  0/20  speed 0.25
+rl_random 上り坂 15°        fell  0/20  speed 0.01
+rl_random でこぼこ 6 cm      fell  1/20  speed 0.12
+rl_random 荷物 +4 kg       fell  0/20  speed 0.21
+rl_random 押される 60 N      fell  4/20  speed 0.20

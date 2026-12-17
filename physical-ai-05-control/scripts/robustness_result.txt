@@ -1,0 +1,48 @@
+pp (0.4, 2.0) 1.0 0.1 p95 0.048 max 0.109 rate 0.030
+pp (0.4, 2.0) 1.0 0.2 LOST
+pp (0.4, 2.0) 1.0 0.3 LOST
+pp (0.4, 2.0) 1.5 0.1 p95 0.076 max 0.156 rate 0.043
+pp (0.4, 2.0) 1.5 0.2 LOST
+pp (0.4, 2.0) 1.5 0.3 LOST
+pp (0.6, 4.0) 1.0 0.1 p95 0.192 max 0.344 rate 0.022
+pp (0.6, 4.0) 1.0 0.2 p95 0.152 max 0.299 rate 0.024
+pp (0.6, 4.0) 1.0 0.3 p95 0.122 max 0.274 rate 0.027
+pp (0.6, 4.0) 1.5 0.1 p95 0.264 max 0.454 rate 0.031
+pp (0.6, 4.0) 1.5 0.2 p95 0.190 max 0.409 rate 0.035
+pp (0.6, 4.0) 1.5 0.3 p95 0.404 max 0.642 rate 0.049
+pp (0.9, 6.0) 1.0 0.1 p95 0.636 max 0.912 rate 0.018
+pp (0.9, 6.0) 1.0 0.2 p95 0.534 max 0.811 rate 0.018
+pp (0.9, 6.0) 1.0 0.3 p95 0.449 max 0.693 rate 0.019
+pp (0.9, 6.0) 1.5 0.1 p95 0.971 max 1.302 rate 0.024
+pp (0.9, 6.0) 1.5 0.2 p95 0.786 max 1.088 rate 0.025
+pp (0.9, 6.0) 1.5 0.3 p95 0.599 max 0.945 rate 0.028
+pp (1.2, 6.0) 1.0 0.1 p95 0.950 max 1.337 rate 0.016
+pp (1.2, 6.0) 1.0 0.2 p95 0.821 max 1.115 rate 0.017
+pp (1.2, 6.0) 1.0 0.3 p95 0.713 max 1.003 rate 0.017
+pp (1.2, 6.0) 1.5 0.1 p95 1.589 max 2.074 rate 0.020
+pp (1.2, 6.0) 1.5 0.2 p95 1.318 max 1.693 rate 0.022
+pp (1.2, 6.0) 1.5 0.3 p95 1.125 max 1.496 rate 0.024
+pp (1.5, 8.0) 1.0 0.1 p95 1.779 max 2.310 rate 0.013
+pp (1.5, 8.0) 1.0 0.2 p95 1.625 max 2.056 rate 0.013
+pp (1.5, 8.0) 1.0 0.3 p95 1.432 max 1.789 rate 0.014
+pp (1.5, 8.0) 1.5 0.1 p95 2.849 max 3.524 rate 0.016
+pp (1.5, 8.0) 1.5 0.2 p95 2.529 max 3.071 rate 0.017
+pp (1.5, 8.0) 1.5 0.3 p95 2.247 max 2.796 rate 0.018
+mpc believes 0.1 1.0 0.1 p95 0.027 max 0.108 rate 0.032
+mpc believes 0.1 1.0 0.2 p95 0.044 max 0.143 rate 0.048
+mpc believes 0.1 1.0 0.3 LOST
+mpc believes 0.1 1.5 0.1 p95 0.025 max 0.087 rate 0.047
+mpc believes 0.1 1.5 0.2 p95 2.060 max 3.413 rate 0.389
+mpc believes 0.1 1.5 0.3 LOST
+mpc believes 0.2 1.0 0.1 p95 0.032 max 0.053 rate 0.034
+mpc believes 0.2 1.0 0.2 p95 0.027 max 0.120 rate 0.033
+mpc believes 0.2 1.0 0.3 p95 0.063 max 0.160 rate 0.058
+mpc believes 0.2 1.5 0.1 p95 0.070 max 0.128 rate 0.235
+mpc believes 0.2 1.5 0.2 p95 0.032 max 0.090 rate 0.065
+mpc believes 0.2 1.5 0.3 p95 1.707 max 2.598 rate 0.385
+mpc believes 0.3 1.0 0.1 p95 0.077 max 0.123 rate 0.280
+mpc believes 0.3 1.0 0.2 p95 0.055 max 0.083 rate 0.248
+mpc believes 0.3 1.0 0.3 p95 0.033 max 0.133 rate 0.036
+mpc believes 0.3 1.5 0.1 p95 0.295 max 0.500 rate 0.347
+mpc believes 0.3 1.5 0.2 p95 0.420 max 0.671 rate 0.362
+mpc believes 0.3 1.5 0.3 p95 0.123 max 0.285 rate 0.158

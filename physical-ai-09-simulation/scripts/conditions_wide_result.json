@@ -1,0 +1,2342 @@
+[
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "平地",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": -0.07917853820943505,
+"seconds": 20.019999999999662,
+"speed": -0.003954971938533286,
+"controller": "rl_wide",
+"cond": "上り坂 8°",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.41781946931570485,
+"seconds": 20.019999999999662,
+"speed": 0.020870103362423172,
+"controller": "rl_wide",
+"cond": "下り坂 8°",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.13630964517245217,
+"seconds": 20.019999999999662,
+"speed": 0.006808673585037686,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.17383865285354616,
+"seconds": 20.019999999999662,
+"speed": 0.008683249393284171,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.11865105743641093,
+"seconds": 20.019999999999662,
+"speed": 0.0059266262455750715,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.09797005920862914,
+"seconds": 20.019999999999662,
+"speed": 0.004893609351080459,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.1332731663368989,
+"seconds": 20.019999999999662,
+"speed": 0.006657001315529528,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.1340678849516479,
+"seconds": 20.019999999999662,
+"speed": 0.006696697550032476,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.11696535254781343,
+"seconds": 20.019999999999662,
+"speed": 0.005842425202188582,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.12190592091561298,
+"seconds": 20.019999999999662,
+"speed": 0.00608920683894181,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.10545134691985526,
+"seconds": 20.019999999999662,
+"speed": 0.005267300045946905,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.08413481968986838,
+"seconds": 20.019999999999662,
+"speed": 0.0042025384460474425,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.11449201121929825,
+"seconds": 20.019999999999662,
+"speed": 0.0057188816792857235,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.08953852529051178,
+"seconds": 20.019999999999662,
+"speed": 0.0044724538107149495,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.11858681526395638,
+"seconds": 20.019999999999662,
+"speed": 0.005923417345852067,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.11462479875250328,
+"seconds": 20.019999999999662,
+"speed": 0.005725514423202059,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.1093277486253411,
+"seconds": 20.019999999999662,
+"speed": 0.005460926504762385,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.14702217923155256,
+"seconds": 20.019999999999662,
+"speed": 0.007343765196381371,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.12164257845626356,
+"seconds": 20.019999999999662,
+"speed": 0.006076052869943337,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.09609302933364651,
+"seconds": 20.019999999999662,
+"speed": 0.004799851615067339,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.08415933841193497,
+"seconds": 20.019999999999662,
+"speed": 0.00420376315743938,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.10875177663708252,
+"seconds": 20.019999999999662,
+"speed": 0.005432156675179039,
+"controller": "rl_wide",
+"cond": "でこぼこ 3 cm",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"cond": "滑る床 (摩擦 0.3)",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.08649708897605977,
+"seconds": 20.019999999999662,
+"speed": 0.0043205339148881736,
+"controller": "rl_wide",
+"cond": "荷物 +2 kg",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.11693805140733354,
+"seconds": 20.019999999999662,
+"speed": 0.005841061508857918,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.12048461802981744,
+"seconds": 20.019999999999662,
+"speed": 0.006018212688802172,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.11915807206543004,
+"seconds": 20.019999999999662,
+"speed": 0.005951951651619982,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.12081363907507979,
+"seconds": 20.019999999999662,
+"speed": 0.006034647306447644,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.1316802303326711,
+"seconds": 20.019999999999662,
+"speed": 0.0065774340825511144,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.1387205512732187,
+"seconds": 20.019999999999662,
+"speed": 0.006929098465195856,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.13018044847107837,
+"seconds": 20.019999999999662,
+"speed": 0.0065025199036503785,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.1318859413319542,
+"seconds": 20.019999999999662,
+"speed": 0.006587709357240581,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.1210903774734786,
+"seconds": 20.019999999999662,
+"speed": 0.006048470403270762,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.11974394723205616,
+"seconds": 20.019999999999662,
+"speed": 0.005981216145457452,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.13118729652676256,
+"seconds": 20.019999999999662,
+"speed": 0.006552812014323915,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.11688774630971334,
+"seconds": 20.019999999999662,
+"speed": 0.005838548766719047,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.13756491790096398,
+"seconds": 20.019999999999662,
+"speed": 0.006871374520527787,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.13999598984556258,
+"seconds": 20.019999999999662,
+"speed": 0.0069928066855926545,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.11815170544497161,
+"seconds": 20.019999999999662,
+"speed": 0.0059016835886600205,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.13268443253823864,
+"seconds": 20.019999999999662,
+"speed": 0.006627594032879165,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.12876890753492867,
+"seconds": 20.019999999999662,
+"speed": 0.006432013363383159,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.1418833660749863,
+"seconds": 20.019999999999662,
+"speed": 0.007087081222526908,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.12462245360424644,
+"seconds": 20.019999999999662,
+"speed": 0.006224897782429997,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.11450869381175306,
+"seconds": 20.019999999999662,
+"speed": 0.005719714975612138,
+"controller": "rl_wide",
+"cond": "押される 30 N",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.13393647588686236,
+"seconds": 20.019999999999662,
+"speed": 0.006690133660682549,
+"controller": "rl_wide",
+"cond": "遅れ 0.04 秒",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.09725252346502239,
+"seconds": 20.019999999999662,
+"speed": 0.004857768404846355,
+"controller": "rl_wide",
+"cond": "モーター 8 割",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": -0.1887944730484719,
+"seconds": 20.019999999999662,
+"speed": -0.00943029335906469,
+"controller": "rl_wide",
+"cond": "上り坂 15°",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.005927237278096616,
+"seconds": 20.019999999999662,
+"speed": 0.00029606579810672907,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.0781093526451512,
+"seconds": 20.019999999999662,
+"speed": 0.0039015660661914347,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.05930525008788268,
+"seconds": 20.019999999999662,
+"speed": 0.002962300204189994,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.0294741347917323,
+"seconds": 20.019999999999662,
+"speed": 0.0014722345050815584,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.05540058675924502,
+"seconds": 20.019999999999662,
+"speed": 0.0027672620758864117,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": -0.002314427912281009,
+"seconds": 20.019999999999662,
+"speed": -0.00011560578982422817,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.013982353896869078,
+"seconds": 20.019999999999662,
+"speed": 0.0006984192755678979,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": -0.005707701440731896,
+"seconds": 20.019999999999662,
+"speed": -0.00028509997206453507,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.03545118466083944,
+"seconds": 20.019999999999662,
+"speed": 0.0017707884445974046,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.04322930739194218,
+"seconds": 20.019999999999662,
+"speed": 0.002159306063533612,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.06738763556948764,
+"seconds": 20.019999999999662,
+"speed": 0.003366015762711727,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.023464069208802587,
+"seconds": 20.019999999999662,
+"speed": 0.001172031429011138,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.05155028367352116,
+"seconds": 20.019999999999662,
+"speed": 0.00257493924443167,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.09415912898486567,
+"seconds": 20.019999999999662,
+"speed": 0.004703253196047316,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.10325383136959908,
+"seconds": 20.019999999999662,
+"speed": 0.005157534034445596,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.04313862154191431,
+"seconds": 20.019999999999662,
+"speed": 0.002154776300794957,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.05890817741528118,
+"seconds": 20.019999999999662,
+"speed": 0.0029424664043597487,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.05192733799209508,
+"seconds": 20.019999999999662,
+"speed": 0.0025937731264783193,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.03382189861749894,
+"seconds": 20.019999999999662,
+"speed": 0.0016894055253496257,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.01841466074472343,
+"seconds": 20.019999999999662,
+"speed": 0.0009198132240121749,
+"controller": "rl_wide",
+"cond": "でこぼこ 6 cm",
+"seed": 7019
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7000
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7001
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7002
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7003
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7004
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7005
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7009
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7010
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7012
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7013
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7014
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7015
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7016
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.07011374265216123,
+"seconds": 20.019999999999662,
+"speed": 0.0035021849476604603,
+"controller": "rl_wide",
+"cond": "荷物 +4 kg",
+"seed": 7019
+},
+{
+"fell": true,
+"distance": 0.1945083225391929,
+"seconds": 7.279999999999933,
+"speed": 0.026718176172966304,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7000
+},
+{
+"fell": true,
+"distance": 0.5094724394895036,
+"seconds": 12.779999999999816,
+"speed": 0.03986482312124499,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7001
+},
+{
+"fell": true,
+"distance": 0.18352774130870322,
+"seconds": 17.79999999999971,
+"speed": 0.010310547264534058,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7002
+},
+{
+"fell": true,
+"distance": 0.5955036163936178,
+"seconds": 10.859999999999857,
+"speed": 0.054834587144901074,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7003
+},
+{
+"fell": true,
+"distance": 0.10743773789901129,
+"seconds": 4.299999999999996,
+"speed": 0.024985520441630552,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7004
+},
+{
+"fell": true,
+"distance": 0.2091580516086953,
+"seconds": 13.819999999999794,
+"speed": 0.01513444657081754,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7005
+},
+{
+"fell": true,
+"distance": 0.08209159005004599,
+"seconds": 12.13999999999983,
+"speed": 0.006762074962936337,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7006
+},
+{
+"fell": false,
+"distance": 0.1781516464140928,
+"seconds": 20.019999999999662,
+"speed": 0.008898683637067722,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7007
+},
+{
+"fell": false,
+"distance": 0.17499642874484309,
+"seconds": 20.019999999999662,
+"speed": 0.008741080356885417,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7008
+},
+{
+"fell": false,
+"distance": 0.12412614382444707,
+"seconds": 20.019999999999662,
+"speed": 0.00620010708413832,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7009
+},
+{
+"fell": true,
+"distance": 0.1541129225317156,
+"seconds": 2.880000000000002,
+"speed": 0.05351143143462343,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7010
+},
+{
+"fell": true,
+"distance": 0.3604881254736644,
+"seconds": 18.399999999999697,
+"speed": 0.019591745949655997,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7011
+},
+{
+"fell": false,
+"distance": 0.8911475157977841,
+"seconds": 20.019999999999662,
+"speed": 0.04451286292696299,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7012
+},
+{
+"fell": true,
+"distance": 0.2323338853529409,
+"seconds": 6.299999999999954,
+"speed": 0.03687839450046708,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7013
+},
+{
+"fell": true,
+"distance": 0.1499525849689248,
+"seconds": 12.899999999999814,
+"speed": 0.011624231392940075,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7014
+},
+{
+"fell": true,
+"distance": 0.43369298550846325,
+"seconds": 9.019999999999897,
+"speed": 0.04808126225149315,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7015
+},
+{
+"fell": true,
+"distance": 0.2764494816065345,
+"seconds": 7.319999999999932,
+"speed": 0.03776632262384386,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7016
+},
+{
+"fell": true,
+"distance": 0.16309820981266382,
+"seconds": 3.3400000000000025,
+"speed": 0.04883179934510889,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7017
+},
+{
+"fell": false,
+"distance": 0.12091214273365024,
+"seconds": 20.019999999999662,
+"speed": 0.0060395675691135,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7018
+},
+{
+"fell": false,
+"distance": 0.17155977461468308,
+"seconds": 20.019999999999662,
+"speed": 0.008569419311422875,
+"controller": "rl_wide",
+"cond": "押される 60 N",
+"seed": 7019
+}
+]

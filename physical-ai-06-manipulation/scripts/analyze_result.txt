@@ -1,0 +1,35 @@
+== tolerance: success vs offset, by clearance (gap between finger and object per side)
+<1cm 0mm:100  5mm:100  10mm:22  15mm:0  20mm:0  25mm:0  30mm:0  35mm:0  40mm:0
+1-2cm 0mm:100  5mm:100  10mm:100  15mm:58  20mm:7  25mm:0  30mm:0  35mm:0  40mm:0
+>=2cm 0mm:100  5mm:100  10mm:100  15mm:100  20mm:100  25mm:61  30mm:12  35mm:0  40mm:0
+
+== perception errors (rule-based planner)
+calib  +0.005  all  97.6% (n=900)  seen  99.6% (n=450)  unseen  95.6% (n=450)
+calib  +0.010  all  95.0% (n=900)  seen  96.2% (n=450)  unseen  93.8% (n=450)
+calib  +0.020  all  71.6% (n=900)  seen  60.0% (n=450)  unseen  83.1% (n=450)
+calib  +0.030  all  50.3% (n=900)  seen  27.3% (n=450)  unseen  73.3% (n=450)
+noise  +0.002  all  95.7% (n=900)  seen  98.2% (n=450)  unseen  93.1% (n=450)
+noise  +0.005  all  93.6% (n=900)  seen  97.8% (n=450)  unseen  89.3% (n=450)
+noise  +0.010  all  88.1% (n=900)  seen  94.0% (n=450)  unseen  82.2% (n=450)
+noise  +0.020  all  44.1% (n=900)  seen  60.2% (n=450)  unseen  28.0% (n=450)
+none   +0.000  all  97.7% (n=900)  seen  99.8% (n=450)  unseen  95.6% (n=450)
+scale  -0.100  all  54.4% (n=900)  seen  38.7% (n=450)  unseen  70.2% (n=450)
+scale  -0.050  all  84.6% (n=900)  seen  80.0% (n=450)  unseen  89.1% (n=450)
+scale  +0.050  all  88.1% (n=900)  seen  88.2% (n=450)  unseen  88.0% (n=450)
+scale  +0.100  all  60.7% (n=900)  seen  47.1% (n=450)  unseen  74.2% (n=450)
+rule-based grasp centre vs true object centre (clean camera): median 4.2 mm, p90 8.1 mm
+
+== grip force and the invisible physics (seen shapes, clean camera)
+grip  2.0 N: success  42.9% (n=450);  friction*grip < weight: 243 objects, success 0%;  >=1.5x weight: success 100%
+grip  5.0 N: success  91.1% (n=450);  friction*grip < weight: 33 objects, success 0%;  >=1.5x weight: success 100%
+grip 15.0 N: success  99.6% (n=450);  friction*grip < weight: 0 objects, success nan%;  >=1.5x weight: success 100%
+
+== learned grasp scorer vs rule-based (train: box/cylinder/sphere only), positive rate 0.40
+n= 1000 noise 2mm  seen: L 97 / R 99  unseen: L 89 / R 94  box: L 96 / R 98  cylinder: L 97 / R 100  sphere: L 99 / R 100  capsule: L 83 / R 97  ellipsoid: L 89 / R 99  lshape: L 95 / R 87
+n= 1000 noise 10mm  seen: L 93 / R 96  unseen: L 90 / R 85  box: L 93 / R 87  cylinder: L 90 / R 99  sphere: L 96 / R 100  capsule: L 86 / R 93  ellipsoid: L 89 / R 99  lshape: L 93 / R 61
+n= 3000 noise 2mm  seen: L 99 / R 99  unseen: L 91 / R 94  box: L 98 / R 98  cylinder: L 99 / R 100  sphere: L 100 / R 100  capsule: L 89 / R 97  ellipsoid: L 86 / R 99  lshape: L 97 / R 87
+n= 3000 noise 10mm  seen: L 98 / R 96  unseen: L 88 / R 85  box: L 97 / R 87  cylinder: L 97 / R 99  sphere: L 99 / R 100  capsule: L 89 / R 93  ellipsoid: L 85 / R 99  lshape: L 91 / R 61
+n=10000 noise 2mm  seen: L 100 / R 99  unseen: L 93 / R 94  box: L 100 / R 98  cylinder: L 99 / R 100  sphere: L 100 / R 100  capsule: L 89 / R 97  ellipsoid: L 90 / R 99  lshape: L 99 / R 87
+n=10000 noise 10mm  seen: L 97 / R 96  unseen: L 91 / R 85  box: L 95 / R 87  cylinder: L 97 / R 99  sphere: L 99 / R 100  capsule: L 90 / R 93  ellipsoid: L 87 / R 99  lshape: L 95 / R 61
+n=30000 noise 2mm  seen: L 100 / R 99  unseen: L 93 / R 94  box: L 99 / R 98  cylinder: L 100 / R 100  sphere: L 100 / R 100  capsule: L 91 / R 97  ellipsoid: L 88 / R 99  lshape: L 99 / R 87
+n=30000 noise 10mm  seen: L 98 / R 96  unseen: L 92 / R 85  box: L 97 / R 87  cylinder: L 97 / R 99  sphere: L 99 / R 100  capsule: L 94 / R 93  ellipsoid: L 86 / R 99  lshape: L 97 / R 61

@@ -1,0 +1,1622 @@
+[
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "そのまま",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.12227806779912634,
+"seconds": 20.019999999999662,
+"speed": 0.006107795594362058,
+"controller": "rl_wide",
+"change": "計算の刻み 2→5 ms",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.19994024280912873,
+"seconds": 20.019999999999662,
+"speed": 0.009987025115341264,
+"controller": "rl_wide",
+"change": "地面が柔らかい",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.0323598380181978,
+"seconds": 20.019999999999662,
+"speed": 0.0016163755253845327,
+"controller": "rl_wide",
+"change": "関節の摩擦 3 倍",
+"seed": 9019
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9000
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9001
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9002
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9003
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9004
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9005
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9006
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9007
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9008
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9009
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9010
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9011
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9012
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9013
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9014
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9015
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9016
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9017
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9018
+},
+{
+"fell": true,
+"distance": -0.08610294756245616,
+"seconds": 3.3200000000000025,
+"speed": -0.025934622759775934,
+"controller": "rl_wide",
+"change": "関節の摩擦なし",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.028210721358077565,
+"seconds": 20.019999999999662,
+"speed": 0.0014091269409629392,
+"controller": "rl_wide",
+"change": "モーターが柔らかい (kp 半分)",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.10769433731952498,
+"seconds": 20.019999999999662,
+"speed": 0.005379337528447892,
+"controller": "rl_wide",
+"change": "体の重心 3 cm 後ろ",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": -0.016530093179398582,
+"seconds": 20.019999999999662,
+"speed": -0.0008256789799899531,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.02405988720355561,
+"seconds": 20.019999999999662,
+"speed": 0.0012017925676101905,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": -0.004445670350088772,
+"seconds": 20.019999999999662,
+"speed": -0.00022206145604839394,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": -0.08333743544212714,
+"seconds": 20.019999999999662,
+"speed": -0.004162709063043384,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": -0.037162864479458615,
+"seconds": 20.019999999999662,
+"speed": -0.0018562869370359262,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.08043507930390123,
+"seconds": 20.019999999999662,
+"speed": 0.004017736228966163,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": -0.002041783356644321,
+"seconds": 20.019999999999662,
+"speed": -0.0001019871806515662,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": -0.0631779251691305,
+"seconds": 20.019999999999662,
+"speed": -0.0031557405179386397,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.06185535655519157,
+"seconds": 20.019999999999662,
+"speed": 0.0030896781496100203,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.03524836617558563,
+"seconds": 20.019999999999662,
+"speed": 0.0017606576511281832,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.04465326679699856,
+"seconds": 20.019999999999662,
+"speed": 0.002230432906943023,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.07131192624649534,
+"seconds": 20.019999999999662,
+"speed": 0.00356203427804678,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": -0.05010688013979546,
+"seconds": 20.019999999999662,
+"speed": -0.0025028411658239913,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": -0.1317729508681249,
+"seconds": 20.019999999999662,
+"speed": -0.006582065477928428,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.1276450084749894,
+"seconds": 20.019999999999662,
+"speed": 0.006375874549200378,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": -0.0531676205658962,
+"seconds": 20.019999999999662,
+"speed": -0.0026557253029918628,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.03233456013934936,
+"seconds": 20.019999999999662,
+"speed": 0.0016151128940734218,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.0002835241485932102,
+"seconds": 20.019999999999662,
+"speed": 1.4162045384276474e-05,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.04707280782445645,
+"seconds": 20.019999999999662,
+"speed": 0.0023512891021207414,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.08131380478572034,
+"seconds": 20.019999999999662,
+"speed": 0.00406162861067541,
+"controller": "rl_wide",
+"change": "傾きセンサにノイズ",
+"seed": 9019
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9000
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9001
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9002
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9003
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9004
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9005
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9006
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9007
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9008
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9009
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9010
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9011
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9012
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9013
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9014
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9015
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9016
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9017
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9018
+},
+{
+"fell": false,
+"distance": 0.05145504880718966,
+"seconds": 20.019999999999662,
+"speed": 0.002570182258101425,
+"controller": "rl_wide",
+"change": "センサが 0.02 秒遅れ",
+"seed": 9019
+}
+]

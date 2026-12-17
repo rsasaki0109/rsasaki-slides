@@ -1,0 +1,104 @@
+{
+ "repeat0": {
+  "change": {},
+  "wall_s": 436.30290031433105,
+  "eval": [
+   "ops_repeat0                  poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "repeat1": {
+  "change": {},
+  "wall_s": 58.35040473937988,
+  "eval": [
+   "ops_repeat1                  poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "repeat2": {
+  "change": {},
+  "wall_s": 59.53556180000305,
+  "eval": [
+   "ops_repeat2                  poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "threads4_0": {
+  "change": {
+   "max_num_threads": 4
+  },
+  "wall_s": 47.09806680679321,
+  "eval": [
+   "ops_threads4_0               poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "threads4_1": {
+  "change": {
+   "max_num_threads": 4
+  },
+  "wall_s": 50.03806662559509,
+  "eval": [
+   "ops_threads4_1               poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "threads4_2": {
+  "change": {
+   "max_num_threads": 4
+  },
+  "wall_s": 44.519368171691895,
+  "eval": [
+   "ops_threads4_2               poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "voxel0.9": {
+  "change": {
+   "voxel_size": 0.9
+  },
+  "wall_s": 60.34754419326782,
+  "eval": [
+   "ops_voxel0.9                 poses   2745  APE rmse    2.800 m  max    8.312 m  t_rel 0.907 %"
+  ]
+ },
+ "voxel1.1": {
+  "change": {
+   "voxel_size": 1.1
+  },
+  "wall_s": 52.437252044677734,
+  "eval": [
+   "ops_voxel1.1                 poses   2745  APE rmse    2.345 m  max    6.615 m  t_rel 0.829 %"
+  ]
+ },
+ "corr0.45": {
+  "change": {
+   "max_correspondence_distance": 0.45
+  },
+  "wall_s": 54.4998984336853,
+  "eval": [
+   "ops_corr0.45                 poses   2745  APE rmse    2.607 m  max    7.615 m  t_rel 0.877 %"
+  ]
+ },
+ "corr0.55": {
+  "change": {
+   "max_correspondence_distance": 0.55
+  },
+  "wall_s": 62.189053535461426,
+  "eval": [
+   "ops_corr0.55                 poses   2745  APE rmse    2.771 m  max    7.565 m  t_rel 0.892 %"
+  ]
+ },
+ "iter50": {
+  "change": {
+   "max_iterations": 50
+  },
+  "wall_s": 67.12031483650208,
+  "eval": [
+   "ops_iter50                   poses   2745  APE rmse    2.521 m  max    6.738 m  t_rel 0.852 %"
+  ]
+ },
+ "minrange1.5": {
+  "change": {
+   "min_range": 1.5
+  },
+  "wall_s": 63.09411931037903,
+  "eval": [
+   "ops_minrange1.5              poses   2745  APE rmse    2.638 m  max    7.066 m  t_rel 0.873 %"
+  ]
+ }
+}

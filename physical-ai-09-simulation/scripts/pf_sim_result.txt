@@ -1,0 +1,8 @@
+simulated scans: mean points 711.5507246376811
+map [2778 2516] road cells 272663 area m2 10907
+100 ok 0/20 wrong 4 median scans to lock None ms/scan 0.3
+300 ok 2/20 wrong 3 median scans to lock 100.5 ms/scan 0.8
+1000 ok 1/20 wrong 3 median scans to lock 107.0 ms/scan 2.8
+3000 ok 3/20 wrong 0 median scans to lock 91.0 ms/scan 8.5
+10000 ok 7/20 wrong 2 median scans to lock 101.0 ms/scan 32.1
+30000 ok 9/20 wrong 2 median scans to lock 79.0 ms/scan 117.8

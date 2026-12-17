@@ -1,0 +1,27 @@
+schema_version: slac.check_frames/v0.1
+frames:
+- name: imu
+  parent: base_link
+  translation_m:
+  - 0.0
+  - 0.0
+  - 0.0
+  rotation_quat_xyzw:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+- name: velodyne
+  parent: base_link
+  translation_m:
+  - 0.810543972
+  - -0.307054372
+  - 0.802723995
+  rotation_quat_xyzw:
+  - -0.007412088
+  - 0.001015086
+  - 0.000385188
+  - 0.999971941
+topic_frames:
+  /kitti/imu: imu
+  /kitti/velo: velodyne

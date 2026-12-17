@@ -1,0 +1,34 @@
+base_frame: base_link
+convergence_criterion: 1.0e-05
+deskew: false
+double_downsample: true
+extrinsic_imu2base_quat_xyzw_xyz:
+- 0.0
+- 0.0
+- 0.0
+- 1.0
+- 0.0
+- 0.0
+- 0.0
+extrinsic_lidar2base_quat_xyzw_xyz:
+- -0.007412088
+- 0.001015086
+- 0.000385188
+- 0.999971941
+- 0.810543972
+- -0.307054372
+- 0.802723995
+imu_frame: ''
+initialization_phase: false
+legacy_voxel_downsample: false
+centered_voxel_downsample: true
+lidar_frame: ''
+max_correspondence_distance: 0.5
+max_expected_jerk: 3.0
+max_iterations: 100
+max_num_threads: 1
+max_range: 100.0
+min_beta: 200.0
+min_range: 1.0
+odom_frame: odom
+voxel_size: 1.0

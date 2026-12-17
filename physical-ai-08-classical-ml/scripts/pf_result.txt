@@ -1,0 +1,7 @@
+map [2778 2516] road cells 272663 area m2 10907
+100 ok 0/20 wrong 0 median scans to lock None ms/scan 0.4
+300 ok 6/20 wrong 1 median scans to lock 120.0 ms/scan 0.9
+1000 ok 6/20 wrong 2 median scans to lock 101.0 ms/scan 2.4
+3000 ok 12/20 wrong 3 median scans to lock 0.0 ms/scan 7.3
+10000 ok 18/20 wrong 0 median scans to lock 0.0 ms/scan 34.5
+30000 ok 20/20 wrong 0 median scans to lock 0.0 ms/scan 119.3
