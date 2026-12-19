@@ -215,7 +215,7 @@ for ax, key in zip(axs, ["prior", 0, 40, 90]):
     ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
     for s in ax.spines.values():
         s.set_visible(False)
-fig.text(0.5, 0.01, f"灰色：レーザーの地図　青：粒（{N_SNAP} 個、重みの小さい粒は省略）　オレンジの星：本当の位置",
+fig.text(0.5, 0.01, f"灰色：LiDAR の地図　青：粒（{N_SNAP} 個、重みの小さい粒は省略）　オレンジの星：本当の位置",
          ha="center", fontsize=15, color=MUTED)
 fig.tight_layout(rect=(0, 0.05, 1, 1)); fig.savefig(os.path.join(OUT, "pf_snapshots.png"), bbox_inches="tight")
 plt.close(fig)

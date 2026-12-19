@@ -74,7 +74,7 @@ style: |
 - **佐々木 涼平**（X / GitHub: @rsasaki0109）
 - 仕事はロボティクス関係
 - ロボティクス系のオープンソース開発が好き
-  - lidar_slam（レーザーで地図と位置を作る OSS）
+  - lidar_slam（LiDAR で地図と位置を作る OSS）
   - visloc-rs（カメラで地図と位置を作る OSS）
 
 <!-- 30秒 / 累計 0:50 -->
