@@ -81,7 +81,7 @@ ax1.scatter(-obs[:, 1], obs[:, 0], s=0.8, c=BLUE, lw=0)
 car(ax1)
 ax1.annotate('', (0, 6.5), (0, 3.0), arrowprops=dict(arrowstyle='-|>', color=INK, lw=1.8))
 topdown(ax1, 26); ax1.set_ylim(-9, 15); scalebar(ax1, 14, -8.5)
-ax1.set_title(f'同じ瞬間のレーザー 1 回転（{len(s):,} 点）を上から', loc='left', fontsize=15, color=INK)
+ax1.set_title(f'同じ瞬間の LiDAR 1 回転（{len(s):,} 点）を上から', loc='left', fontsize=15, color=INK)
 ax1.text(-26, -8.5, '青：高さ 0.3〜2.5 m（壁・車・木）　灰：地面', fontsize=12, color=MUTED, va='bottom', bbox=dict(fc='white', ec='none', alpha=0.9, pad=2))
 fig.savefig(OUT + 'kitti05_frame.png', bbox_inches='tight'); plt.close(fig)
 

@@ -36,10 +36,10 @@ def sensor(p, c, name, axes, lp):
         ax.text(e[0] + 0.04 * np.sign(d[0]), e[1] + (0.07 if d[1] >= 0 else -0.09), lab, fontsize=13, color=c, ha='center', va='center')
     ax.plot(p[0], p[1], 'o', ms=15, color=c, mec='white', mew=2.5, zorder=3)
     ax.text(lp[0], lp[1], name, fontsize=15, color='#222222', ha='center', va='center')
-sensor(np.zeros(3), '#257de0', 'レーザー', [([1, 0], 'x')], (0.0, -0.2))
+sensor(np.zeros(3), '#257de0', 'LiDAR', [([1, 0], 'x')], (0.0, -0.2))
 sensor(imu_in_velo, '#f47230', 'IMU', [([1, 0], 'x')], (imu_in_velo[0], imu_in_velo[1] + 0.2))
 sensor(cam2_in_velo, '#00a383', 'カメラ', [(cam_z_in_velo[:2], '前 = z'), (cam_x_in_velo[:2], 'x = 画像の右')], (cam2_in_velo[0] + 0.25, cam2_in_velo[1] + 0.2))
-ax.text(-0.25, -0.72, f'IMU はレーザーより {abs(imu_in_velo[0]):.2f} m 後ろ・{imu_in_velo[1]:.2f} m 左・{abs(imu_in_velo[2]):.2f} m 下\nカメラの「x」は、レーザーの「x」と 90 度違う向き',
+ax.text(-0.25, -0.72, f'IMU は LiDAR より {abs(imu_in_velo[0]):.2f} m 後ろ・{imu_in_velo[1]:.2f} m 左・{abs(imu_in_velo[2]):.2f} m 下\nカメラの「x」は、LiDAR の「x」と 90 度違う向き',
         fontsize=14, color='#444444', ha='center', va='center', linespacing=1.6)
 ax.set_xlim(-1.3, 1.5); ax.set_ylim(-0.95, 0.85); ax.set_aspect('equal'); ax.axis('off')
 fig.tight_layout(); fig.savefig('/home/user/rsasaki-slides/physical-ai-02-calibration/img/kitti_rig.png', bbox_inches='tight'); plt.close(fig)

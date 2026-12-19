@@ -54,7 +54,7 @@ oi, oj = np.nonzero(occ)
 mp = lo + (np.c_[oi, oj] + 0.5) * RES
 near = np.hypot(*(mp - pose[:2]).T) < 34
 fig, axs = plt.subplots(1, 2, figsize=(10, 5.0), dpi=200)
-for ax, ns, col, title in [(axs[0], R, C1, "本物のレーザー"), (axs[1], S, C2, "シミュレータで作ったレーザー")]:
+for ax, ns, col, title in [(axs[0], R, C1, "本物の LiDAR"), (axs[1], S, C2, "シミュレータで作った LiDAR")]:
     w = R["to_world"](ns["scans"][k], pose)
     d = np.linalg.norm(ns["scans"][k], axis=1)
     ax.scatter(mp[near, 0], mp[near, 1], s=0.4, color="#c4c4c4", lw=0)
@@ -78,7 +78,7 @@ sizes = ["300", "1000", "3000", "10000", "30000"]
 lab = {"300": "300", "1000": "1000", "3000": "3000", "10000": "1 万", "30000": "3 万"}
 fig, ax = plt.subplots(figsize=(8, 3.9), dpi=200)
 x = np.arange(len(sizes)); w = 0.38
-for off, res, col, name in [(-w / 2, real, C1, "本物のレーザー"), (w / 2, sim, C2, "シミュレータのレーザー")]:
+for off, res, col, name in [(-w / 2, real, C1, "本物の LiDAR"), (w / 2, sim, C2, "シミュレータの LiDAR")]:
     v = [res[s]["n_ok"] for s in sizes]
     ax.bar(x + off, v, w * 0.92, color=col, label=name)
     for xi, vi in zip(x + off, v):

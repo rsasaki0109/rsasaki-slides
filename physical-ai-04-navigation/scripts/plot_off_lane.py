@@ -14,7 +14,7 @@ for line in open(sys.argv[1]):
     name, rest = line.split(" ", 1)
     rows[name] = [(int(a), float(b)) for a, b in re.findall(r"(\d+)m ([\d.]+)%", rest)]
 series = [("imu_only", "IMU だけ", "#6a4ce2"), ("lidar_slam_yaw5", "取り付けが 5° ずれた lidar_slam", "#f47230"),
-          ("lidar_slam", "lidar_slam（レーザー＋IMU）", "#257de0")]
+          ("lidar_slam", "lidar_slam（LiDAR＋IMU）", "#257de0")]
 fig, ax = plt.subplots(figsize=(8, 4.6), dpi=200)
 for key, label, c in series:
     x, y = zip(*rows[key])

@@ -42,7 +42,7 @@ ax.plot(dts, end, 'o', color=TIME, ms=9, mec='white', mew=2)
 for d, e in zip(dts, end):
     if d in (0.2, 0.5, 1.0): ax.annotate(f'{e:.1f} m', (d, e), xytext=(-8, 10), textcoords='offset points', fontsize=13, color=INK, ha='right')
 ax.text(0.1, 31, '0.2 秒までは\nほぼ変わらない', fontsize=14, color=INK, ha='center')
-ax.set_xlabel('レーザーと IMU の時刻のずれ [秒]', fontsize=14, color=MUTED)
+ax.set_xlabel('LiDAR と IMU の時刻のずれ [秒]', fontsize=14, color=MUTED)
 ax.set_ylabel('終点のずれ [m]', fontsize=14, color=MUTED)
 ax.set_xlim(-0.03, 1.05); ax.set_ylim(0, 52)
 ax.yaxis.grid(True, color=GRID); ax.set_axisbelow(True); style(ax)
