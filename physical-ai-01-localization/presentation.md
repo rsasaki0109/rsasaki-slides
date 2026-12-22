@@ -239,10 +239,11 @@ style: |
 | KISS-ICP | LiDAR のみ | ボン大学 |
 | RKO-LIO | LiDAR＋IMU | ボン大学 |
 | lidar_slam | LiDAR＋IMU（RKO-LIO を改造）＋ループ閉じ込み | 自分 |
+| ORB-SLAM3 | ステレオカメラ＋ループ閉じ込み | サラゴサ大学 |
 | visloc-rs | ステレオカメラ＋ループ閉じ込み | 自分 |
 
 - 公平にするため：**同じデータ・同じ正解・同じ評価スクリプト**
-- 各 OSS は作者の既定設定。センサの取り付け位置だけ全員に同じ値を与える
+- LiDAR の OSS は作者の既定設定。センサの取り付け位置は共通の値
 
 <!-- 45秒 / 累計 8:00 -->
 
@@ -395,20 +396,22 @@ style: |
 
 ---
 
-# カメラだけだと？
+<!-- _class: small-text -->
+
+# カメラだけでも、LiDAR 並みに走れる
 
 - ステレオカメラ（左右 2 台）なら距離もわかる
-- 同じ 05 番、カメラだけ＋ループ閉じ込み
+- 3 つとも **ループ閉じ込みあり**。正解と採点も同じ
 
-| 手法 | ズレ |
-|---|---:|
-| ORB-SLAM2（論文値） | 0.8 m |
-| OV2SLAM（論文値） | 1.44 m |
-| visloc-rs（自作） | 1.62 m |
+| ループ閉じ込みあり | 05 番 全体 | 05 番 ゴール | 07 番 全体 | 07 番 ゴール |
+|---|---:|---:|---:|---:|
+| lidar_slam（LiDAR＋IMU） | 1.64 m | 2.65 m | **0.34 m** | **0.29 m** |
+| ORB-SLAM3（カメラだけ） | 0.94 m | 1.41 m | 0.52 m | 0.71 m |
+| visloc-rs（カメラだけ） | **0.85 m** | **1.11 m** | 0.41 m | 0.63 m |
 
-→ カメラだけでも、**LiDAR 並みのズレ** に届く
+→ 長い 05 番はカメラ、短い 07 番は LiDAR がズレにくい
 
-<span class="credit">visloc-rs の値は docs/kitti_multiseq_benchmark.md（GPU で計測）。正解は KITTI odometry 付属の姿勢で、上の表とは評価条件が少し違う</span>
+<span class="credit">全体＝APE（絶対位置誤差）の RMSE、ゴール＝最後の位置のズレ。正解は KITTI 付属の GPS/INS（OXTS）。同じ時刻（05 番 1,125 点、07 番 377 点）で比較。ORB-SLAM3 は付属の KITTI 用設定で 5 回の中央値。visloc-rs は SuperPoint/LightGlue の特徴点（事前に CPU で抽出）、設定はこの 2 本で調整</span>
 
 <!-- 60秒 / 累計 15:00 -->
 
@@ -434,6 +437,7 @@ style: |
 - LiDAR＋IMU なら 2.2 km で平均 2 m 前後
 - 点の時刻を補うと、本家よりズレが小さい（2.36 → 1.80 m）
 - ループ閉じ込みは取り違えると逆効果。合わせ方で 2.53 → 1.64 m
+- ステレオカメラだけでも、LiDAR 並みの精度で走れる
 - 公開データと OSS で、誰でも同じ数字を再現できる
 
 <!-- 45秒 / 累計 17:00 -->
@@ -470,6 +474,7 @@ python configs/evaluate.py lidar_slam=run/odometry_tum.txt
 - github.com/rsasaki0109/lidar_slam
 - github.com/rsasaki0109/visloc-rs
 - github.com/PRBonn/kiss-icp ・ github.com/PRBonn/rko_lio
+- github.com/UZ-SLAMLab/ORB_SLAM3
 
 <!-- 30秒 / 累計 18:00 -->
 
