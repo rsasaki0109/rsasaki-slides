@@ -12,7 +12,8 @@ from pathlib import Path
 import numpy as np
 from scipy.spatial.transform import Rotation
 
-OX = Path(os.environ.get('KITTI_RAW', 'kitti_raw')) / Path('2011_09_30/2011_09_30_drive_0018_extract/oxts')
+DRIVE = os.environ.get('KITTI_DRIVE', '0018')  # 0018 = odometry 05, 0027 = odometry 07
+OX = Path(os.environ.get('KITTI_RAW', 'kitti_raw')) / f'2011_09_30/2011_09_30_drive_{DRIVE}_extract/oxts'
 OUT = Path(__file__).resolve().parent
 
 

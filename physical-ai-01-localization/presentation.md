@@ -166,12 +166,12 @@ style: |
 - **KITTI**：ドイツの街を車で走った公開データ
 - 05 番の走行：**2.2 km・約 5 分**、同じ交差点を何度も通る
 - 正解の位置：高精度の GPS と IMU を組み合わせた装置（GPS/INS）
-- ズレの測り方：推定した軌跡を正解に重ね、**各時刻の位置のズレの平均**（APE：絶対位置誤差、単位はメートル）
+- ズレの測り方：軌跡を正解に重ね、**位置のズレを二乗平均**（APE：絶対位置誤差）
 
 </div>
 <div>
 
-![](img/kitti05_frame.png)
+<img src="img/kitti05_frame.png" style="height: 420px; width: auto;">
 
 </div>
 </div>
@@ -243,7 +243,7 @@ style: |
 | visloc-rs | ステレオカメラ＋ループ閉じ込み | 自分 |
 
 - 公平にするため：**同じデータ・同じ正解・同じ評価スクリプト**
-- LiDAR の OSS は作者の既定設定。センサの取り付け位置は共通の値
+- KISS-ICP・RKO-LIO は作者の既定設定。自作の 2 つは KITTI 向けに設定
 
 <!-- 45秒 / 累計 8:00 -->
 
@@ -270,7 +270,7 @@ style: |
 
 # 全体ではほぼ重なる
 
-![h:520](img/kitti05_traj.png)
+![h:470](img/kitti05_traj.png)
 
 <!-- 30秒 / 累計 9:45 / 2.2 km の地図スケールだと全部重なって見える。差はゴールで見る -->
 
@@ -282,17 +282,19 @@ style: |
 
 ![bg right:50% fit](img/kitti05_traj_zoom.png)
 
-2.2 km 走った最後の位置のズレ
+ゴールでの **水平方向** のズレ
 
 | 手法 | ズレ |
 |---|---:|
 | KISS-ICP | 6.1 m |
 | RKO-LIO | 2.1 m |
-| lidar_slam | 1.7 m |
+| lidar_slam | 1.9 m |
 | ＋来た道で補正 | **0.6 m** |
 
 → 車線 1 本分の差。
 地図を座標で使うなら効く
+
+<span class="credit">高さも含めると RKO-LIO 3.0 m、lidar_slam 3.5 m、来た道で補正すると 2.7 m</span>
 
 <!-- 45秒 / 累計 10:30 -->
 
@@ -398,20 +400,20 @@ style: |
 
 <!-- _class: small-text -->
 
-# カメラだけでも、LiDAR 並みに走れる
+# カメラだけでも、ズレは 1 m 以内
 
 - ステレオカメラ（左右 2 台）なら距離もわかる
 - 3 つとも **ループ閉じ込みあり**。正解と採点も同じ
 
-| ループ閉じ込みあり | 05 番 全体 | 05 番 ゴール | 07 番 全体 | 07 番 ゴール |
+| ループ閉じ込みあり | 05 番 全体 | 05 番 水平だけ | 07 番 全体 | 07 番 水平だけ |
 |---|---:|---:|---:|---:|
-| lidar_slam（LiDAR＋IMU） | 1.64 m | 2.65 m | **0.34 m** | **0.29 m** |
-| ORB-SLAM3（カメラだけ） | 0.94 m | 1.41 m | 0.52 m | 0.71 m |
-| visloc-rs（カメラだけ） | **0.85 m** | **1.11 m** | 0.41 m | 0.63 m |
+| lidar_slam（LiDAR＋IMU） | 1.64 m | **0.36 m** | **0.34 m** | **0.28 m** |
+| ORB-SLAM3（カメラだけ） | 0.94 m | 0.93 m | 0.52 m | 0.48 m |
+| visloc-rs（カメラだけ） | **0.85 m** | 0.80 m | 0.41 m | 0.37 m |
 
-→ 長い 05 番はカメラ、短い 07 番は LiDAR がズレにくい
+→ **水平は LiDAR が一番正確**。05 番の LiDAR のズレは、ほとんどが高さ
 
-<span class="credit">全体＝APE（絶対位置誤差）の RMSE、ゴール＝最後の位置のズレ。正解は KITTI 付属の GPS/INS（OXTS）。同じ時刻（05 番 1,125 点、07 番 377 点）で比較。ORB-SLAM3 は付属の KITTI 用設定で 5 回の中央値。visloc-rs は SuperPoint/LightGlue の特徴点（事前に CPU で抽出）、設定はこの 2 本で調整</span>
+<span class="credit">APE（絶対位置誤差）の RMSE。正解は KITTI 付属の GPS/INS（OXTS）。同じ時刻（05 番 1,125 点、07 番 377 点）で比較。ORB-SLAM3 は付属の KITTI 用設定で 5 回の中央値（07 番は 1 回だけ 5.27 m に失敗）。visloc-rs は SuperPoint/LightGlue の特徴点（事前に CPU で抽出）、設定はこの 2 本で調整</span>
 
 <!-- 60秒 / 累計 15:00 -->
 
@@ -437,7 +439,7 @@ style: |
 - LiDAR＋IMU なら 2.2 km で平均 2 m 前後
 - 点の時刻を補うと、本家よりズレが小さい（2.36 → 1.80 m）
 - ループ閉じ込みは取り違えると逆効果。合わせ方で 2.53 → 1.64 m
-- ステレオカメラだけでも、LiDAR 並みの精度で走れる
+- ステレオカメラだけでもズレは 1 m 以内。水平は LiDAR が一番正確
 - 公開データと OSS で、誰でも同じ数字を再現できる
 
 <!-- 45秒 / 累計 17:00 -->
@@ -461,7 +463,8 @@ style: |
 # 試してみてください
 
 ```bash
-pip install lidarslam kiss-icp rko_lio evo
+git clone --recursive https://github.com/rsasaki0109/lidar_slam
+CMAKE_BUILD_PARALLEL_LEVEL=1 pip install ./lidar_slam/core evo
 # KITTI raw を rosbag に（lidar_slam 付属スクリプト）
 python lidar_slam/scripts/fetch_kitti_raw_drive.py \
     2011_09_30 0018 kitti05 --voxel 0
@@ -470,7 +473,7 @@ python -m lidarslam odometry kitti05/bag --out run \
 python configs/evaluate.py lidar_slam=run/odometry_tum.txt
 ```
 
-- 設定と評価スクリプト：このスライドの configs/
+- 正解の作り方・カメラの採点まで：このスライドの configs/README.md
 - github.com/rsasaki0109/lidar_slam
 - github.com/rsasaki0109/visloc-rs
 - github.com/PRBonn/kiss-icp ・ github.com/PRBonn/rko_lio
@@ -485,6 +488,6 @@ python configs/evaluate.py lidar_slam=run/odometry_tum.txt
 
 # ありがとうございました
 
-次回：ナビゲーション編<br>「地図があっても、ロボットはなぜ迷うのか」
+次回：センサ・キャリブレーション編<br>「ロボットの目と耳は、ずれている」
 
 <!-- 残り時間は質疑 -->

@@ -17,14 +17,16 @@ gt_all = file_interface.read_tum_trajectory_file(L + 'gt_tum.txt')
 calib = {l.split(':')[0]: l.split(':')[1] for l in open('/home/user/work/kitti_raw/2011_09_30/calib_imu_to_velo.txt') if ':' in l}
 T = np.eye(4); T[:3, :3] = np.array(calib['R'].split(), float).reshape(3, 3); T[:3, 3] = np.array(calib['T'].split(), float)
 
-GTS = {}
+GTS, STAMPS = {}, {}
+PATHS = []
 def aligned(path, velo=False):
     tr = file_interface.read_tum_trajectory_file(path)
     if velo:
         tr = PoseTrajectory3D(poses_se3=[p @ T for p in tr.poses_se3], timestamps=tr.timestamps)
     gt, est = sync.associate_trajectories(gt_all, tr, max_diff=0.02)
     est.align(gt, correct_scale=False)
-    GTS[path] = gt.positions_xyz
+    GTS[path], STAMPS[path] = gt.positions_xyz, est.timestamps
+    PATHS.append(path)
     return est.positions_xyz
 
 import glob
@@ -55,6 +57,10 @@ fig.tight_layout(); fig.savefig(OUT + 'kitti05_traj.png', bbox_inches='tight'); 
 fig, ax = plt.subplots(figsize=(6, 6), dpi=200)
 Gs = GTS[kiss]
 d = np.linalg.norm(runs[0][1][:, :2] - Gs[:, :2], axis=1)
+# lidar_slam stamps its poses 0.05 s later than the other two: compare every run at the same instants
+ts = STAMPS[kiss]
+runs = [(name, np.column_stack([np.interp(ts, STAMPS[q], P[:, k]) for k in range(3)]), c)
+        for (name, P, c), q in zip(runs, PATHS)]
 i = len(Gs) - 1; cx, cy = Gs[i, 0] - 8, Gs[i, 1]; r = 12
 for name, P, c in runs: print(name, np.linalg.norm(P[-1, :2] - Gs[-1, :2]))
 ax.plot(Gs[:, 0], Gs[:, 1], color='#222222', lw=6, alpha=0.25, label='正解')
