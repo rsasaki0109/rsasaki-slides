@@ -1,6 +1,7 @@
 base_frame: base_link
+centered_voxel_downsample: false
 convergence_criterion: 1.0e-05
-deskew: false
+deskew: true
 double_downsample: true
 extrinsic_imu2base_quat_xyzw_xyz:
 - 0.0
@@ -19,8 +20,12 @@ extrinsic_lidar2base_quat_xyzw_xyz:
 - -0.307054372
 - 0.802723995
 imu_frame: ''
+imu_topic: /kitti/imu
 initialization_phase: false
+legacy_voxel_downsample: false
 lidar_frame: ''
+lidar_timestamps.azimuth_spin: clockwise
+lidar_topic: /kitti/velo
 max_correspondence_distance: 0.5
 max_expected_jerk: 3.0
 max_iterations: 100
