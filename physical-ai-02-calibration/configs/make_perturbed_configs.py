@@ -16,8 +16,8 @@ for d in (1, 2):                         # pitch [deg], + is nose down
 for s in (1, -1): V[f'roll{s}'] = {'rot': ('x', s)}
 for t in (0.3, 1.0, -1.0): V[f'tx{t}'] = {'t': (0, t)}   # forward [m]
 for t in (1.0, -1.0): V[f'ty{t}'] = {'t': (1, t)}        # left [m]
-for t in (0.3, -0.3): V[f'tz{t}'] = {'t': (2, t)}        # up [m]
-for dt in (0.05, 0.1, -0.1, 0.2, -0.2, 0.5, -0.5, 1.0): V[f'dt{dt}'] = {'dt': dt}  # LiDAR clock [s]
+for t in (0.3, -0.3, 1.0, -1.0): V[f'tz{t}'] = {'t': (2, t)}  # up [m]
+for dt in (0.05, 0.1, -0.1, 0.2, -0.2, 0.5, -0.5, 1.0, -1.0): V[f'dt{dt}'] = {'dt': dt}  # LiDAR clock [s]
 
 for name, v in V.items():
     p = copy.deepcopy(base)
