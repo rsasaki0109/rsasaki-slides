@@ -464,7 +464,7 @@ style: |
 
 ```bash
 git clone --recursive https://github.com/rsasaki0109/lidar_slam
-pip install ./lidar_slam/core kiss-icp rko_lio evo
+CMAKE_BUILD_PARALLEL_LEVEL=1 pip install ./lidar_slam/core evo
 # KITTI raw を rosbag に（lidar_slam 付属スクリプト）
 python lidar_slam/scripts/fetch_kitti_raw_drive.py \
     2011_09_30 0018 kitti05 --voxel 0
