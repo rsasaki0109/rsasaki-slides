@@ -26,7 +26,7 @@ ax.text(0.103, 0.0115, "← この遅れで調整", fontsize=9, color="#666666",
 offsets = {"pid": -0.009, "pp": -0.003, "mpc_blind": 0.003, "mpc_aware": 0.009}
 for key, label, c in series:
     rows = sorted((r for r in d["results"] if r["controller"] == key and r["speed"] == speed), key=lambda r: r["delay"])
-    ok = [r for r in rows if not r["lost"] and r["p95"] < 4.0]
+    ok = [r for r in rows if not r["lost"] and r["max"] < 4.0]
     bad = [r for r in rows if r not in ok]
     ax.plot([r["delay"] for r in ok], [r["p95"] for r in ok], color=c, lw=2, marker="o", ms=6, label=label,
             markeredgecolor="white", markeredgewidth=1.5)
