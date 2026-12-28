@@ -1,6 +1,6 @@
 """Run the #7 walking controllers 1000 times where 20 runs showed no fall.
 
-usage: long_run.py <#7 scripts dir> <out.json> [n]
+usage: long_run.py <#7 scripts dir> <out.json> [n] [training seed, default 0]
 """
 import json
 import multiprocessing as mp
@@ -13,9 +13,11 @@ import numpy as np
 SCRIPTS = sys.argv[1]
 sys.path.insert(0, SCRIPTS)
 N = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
-HAND = (3.0, 0.15, 0.6, 0.5, 0.0)
-CASES = [("rl_random", "押される 30 N", dict(push_n=30)), ("rl_random", "滑る床 (摩擦 0.3)", dict(friction=0.3)),
-         ("rl_flat", "押される 30 N", dict(push_n=30)), ("hand", "押される 30 N", dict(push_n=30))]
+SEED = sys.argv[4] if len(sys.argv) > 4 else "0"   # which of #7's three trainings
+HAND = (2.5, 0.15, 0.3, -1.0, 0.0)
+PUSH = [int(p) for p in os.environ.get("PUSH", "30,40,50").split(",")]
+CTRLS = os.environ.get("CTRLS", "hand,rl_flat,rl_random").split(",")
+CASES = [(c, f"押される {p} N", dict(push_n=p)) for p in PUSH for c in CTRLS]
 POL = {}
 
 
@@ -23,7 +25,7 @@ def init():
     from evaluate import PPOPolicy
     from quadruped import TrotGait
     POL["hand"] = lambda: TrotGait(*HAND)
-    a = PPOPolicy(os.path.join(SCRIPTS, "policies", "flat")); b = PPOPolicy(os.path.join(SCRIPTS, "policies", "random"))
+    a = PPOPolicy(os.path.join(SCRIPTS, "policies", "flat" + SEED)); b = PPOPolicy(os.path.join(SCRIPTS, "policies", "random" + SEED))
     POL["rl_flat"] = lambda: a
     POL["rl_random"] = lambda: b
 
@@ -32,7 +34,7 @@ def job(args):
     from quadruped import Quadruped, run_episode
     ci, seed = args
     ctrl, name, cond = CASES[ci]
-    r = run_episode(Quadruped(cond=dict(cond)), POL[ctrl](), seed)
+    r = run_episode(Quadruped(cond=dict(cond), start_noise=True), POL[ctrl](), seed)
     return dict(controller=ctrl, cond=name, seed=seed, fell=r["fell"], speed=r["speed"])
 
 

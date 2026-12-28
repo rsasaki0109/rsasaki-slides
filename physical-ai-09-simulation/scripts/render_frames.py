@@ -1,5 +1,5 @@
 """Rendered frames: #7's walking controllers in the changed simulators of sim_gap.py (same env code,
-same first evaluation seed 9000). Each row is checked against sim_gap_result.json (fell / distance).
+same first evaluation seed 9000). Each row is checked against sim_gap_result<training>.json (fell / distance).
 
 usage: MUJOCO_GL=egl render_frames.py <#7 scripts dir> <out.png>
 """
@@ -25,17 +25,19 @@ plt.rcParams["font.family"] = "IPAGothic"
 INK, MUTED = "#222222", "#666666"
 FELL, STOOD, WALK = "#f47230", "#b07d00", "#00a383"
 SEED = 9000
-ROWS = [("hand", "そのまま", "人が設計した歩き方\nそのまま"),
-        ("hand", "地面が柔らかい", "人が設計した歩き方\n地面が柔らかい"),
-        ("rl_flat", "センサが 0.02 秒遅れ", "学習（平地だけ）\nセンサが 0.02 秒遅れ"),
-        ("rl_random", "関節の摩擦 3 倍", "学習（色々な条件）\n関節の摩擦 3 倍")]
+# (controller, which of #7's trainings, change, label)
+ROWS = [("hand", "0", "そのまま", "人が設計した歩き方\nそのまま"),
+        ("hand", "0", "関節の摩擦なし", "人が設計した歩き方\n関節の摩擦なし"),
+        ("rl_flat", "0", "センサが 0.02 秒遅れ", "学習（平地だけ）1 回目\nセンサが 0.02 秒遅れ"),
+        ("rl_random", "1", "モーターが柔らかい (kp 半分)", "学習（色々な条件）2 回目\nモーターが柔らかい")]
 NCOL = 3   # frames evenly spaced from the start to the end of the episode (20 s, or the fall)
 
-sim_gap.init()
-saved = json.load(open(os.path.join(HERE, "sim_gap_result.json")))
 
 
-def run(ctrl, change):
+def run(ctrl, training, change):
+    sim_gap.SEED = training
+    sim_gap.init()
+    saved = json.load(open(os.path.join(HERE, f"sim_gap_result{training}.json")))
     ref = [x for x in saved if x["controller"] == ctrl and x["change"] == change and x["seed"] == SEED][0]
     times = list(np.round(np.linspace(0, ref["seconds"] - 0.02, NCOL) / 0.02) * 0.02)
     env = sim_gap.make_env(sim_gap.CHANGES[change])
@@ -74,11 +76,11 @@ def run(ctrl, change):
     return [frames[t] for t in times], res
 
 
-fig = plt.figure(figsize=(13, 5.0), dpi=200)
+fig = plt.figure(figsize=(13, 4.5), dpi=200)
 outer = fig.add_gridspec(2, 2, wspace=0.06, hspace=0.38)
-for i, (ctrl, change, label) in enumerate(ROWS):
-    frames, res = run(ctrl, change)
-    print(ctrl, change, res, flush=True)
+for i, (ctrl, training, change, label) in enumerate(ROWS):
+    frames, res = run(ctrl, training, change)
+    print(ctrl, training, change, res, flush=True)
     if res["fell"]:
         verdict, col = f"{res['seconds']:.1f} 秒で転倒", FELL
     elif res["distance"] / res["seconds"] < 0.1:

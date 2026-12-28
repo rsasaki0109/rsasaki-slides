@@ -1,4 +1,4 @@
-"""Extra figures for deck #11, from the saved results (protocol_result.json, long_run_result.json).
+"""Extra figures for deck #11, from the saved results (protocol_result.json, long_run_result0.json).
 
 usage: python plot_figures.py      (run from anywhere)
 """
@@ -17,9 +17,9 @@ plt.rcParams['font.family'] = 'IPAGothic'
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / 'img'
 INK, MUTED, GRID = '#222222', '#666666', '#e6e6e6'
-C1, C2, C3, C4, BASE = '#257de0', '#f47230', '#00a383', '#8e5bd6', '#9a9a9a'
+C1, C2, C3, BASE = '#257de0', '#f47230', '#00a383', '#9a9a9a'
 P = json.load(open(HERE / 'protocol_result.json'))
-LR = json.load(open(HERE / 'long_run_result.json'))
+LR = json.load(open(HERE / 'long_run_result0.json'))
 
 
 def style(ax):
@@ -102,26 +102,20 @@ ax.legend(loc='lower left', fontsize=13, frameon=False)
 ax.grid(True, which='major', color=GRID); ax.set_axisbelow(True); style(ax)
 fig.tight_layout(); fig.savefig(OUT / 'zero_fail.png', bbox_inches='tight'); plt.close(fig)
 
-# ---- 5. #7 gaits run 1000 times: cumulative falls
-cases = [('rl_flat', '押される 30 N', '平地だけで練習・押される', C2),
-         ('rl_random', '押される 30 N', '色々な条件で練習・押される', C1),
-         ('rl_random', '滑る床 (摩擦 0.3)', '色々な条件で練習・滑る床', C3),
-         ('hand', '押される 30 N', '人が設計・押される', C4)]
-fig, ax = plt.subplots(figsize=(7.6, 4.4), dpi=200)
-ax.axvspan(0, 20, color=BASE, alpha=0.18, lw=0)
-ax.text(24, 58, '第 7 回で\n試した 20 回', fontsize=13, color=MUTED, va='top')
-for ctrl, cond, lab, col in cases:
-    rs = [r for r in LR if r['controller'] == ctrl and r['cond'] == cond]
-    rs.sort(key=lambda r: r['seed'])
+# ---- 5. #7 gaits pushed at 40 N, 1000 runs: cumulative falls
+cases = [('rl_flat', '学習（平地だけ）', C2), ('rl_random', '学習（色々な条件）', C1), ('hand', '人が設計した歩き方', C3)]
+fig, ax = plt.subplots(figsize=(7.6, 4.8), dpi=200)
+ax.axvspan(0, 20, color=BASE, alpha=0.25, lw=0)
+ax.text(28, 108, '最初の 20 回', fontsize=13, color=MUTED, va='top')
+for ctrl, lab, col in cases:
+    rs = sorted([r for r in LR if r['controller'] == ctrl and r['cond'] == '押される 40 N'], key=lambda r: r['seed'])
+    assert len(rs) == 1000
     c = np.cumsum([r['fell'] for r in rs])
-    ax.step(np.arange(1, len(c) + 1), c, where='post', color=col if c[-1] else BASE, lw=2.2, clip_on=False)
-    if c[-1]:
-        ax.text(len(c) - 10, c[-1] + 2, f'{lab}：{c[-1]} 回（{100 * c[-1] / len(c):.1f}%）', ha='right', va='bottom', fontsize=13, color=INK)
-ax.text(990, 3.5, 'ほかの 3 つ：0 回', ha='right', va='bottom', fontsize=13, color=INK)
-ax.set_xlim(0, 1000); ax.set_ylim(0, 75)
+    print(ctrl, 'falls in first 20 / 100 / 1000:', c[19], c[99], c[-1])
+    ax.step(np.arange(1, 1001), c, where='post', color=col, lw=2.4, clip_on=False)
+    x_, y_ = (640, 76) if c[-1] > 50 else (985, c[-1] + 3)
+    ax.text(x_, y_, f'{lab}：{c[-1]} 回', ha='right', va='bottom', fontsize=14, color=INK)
+ax.set_xlim(0, 1000); ax.set_ylim(0, 112)
 ax.set_xlabel('試した回数', fontsize=13, color=MUTED); ax.set_ylabel('転んだ回数（累計）', fontsize=13, color=MUTED)
 ax.yaxis.grid(True, color=GRID); ax.set_axisbelow(True); style(ax)
 fig.tight_layout(); fig.savefig(OUT / 'long_run.png', bbox_inches='tight'); plt.close(fig)
-
-f20 = {c[0] + c[1]: sum(r['fell'] for r in sorted([r for r in LR if r['controller'] == c[0] and r['cond'] == c[1]], key=lambda r: r['seed'])[:20]) for c in cases}
-print('falls in first 20:', f20)

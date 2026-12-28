@@ -1,6 +1,6 @@
 """The wider-practice policy on #7's 13 test conditions (same seeds as #7).
 
-usage: eval_conditions.py <#7 scripts dir> <out.json>
+usage: WIDE=wide0 eval_conditions.py <#7 scripts dir> <out.json>
 """
 import json
 import multiprocessing as mp
@@ -17,14 +17,14 @@ POL = {}
 
 def init():
     from evaluate import PPOPolicy
-    POL["p"] = PPOPolicy(os.path.join(os.path.dirname(os.path.abspath(__file__)), "policies", "wide"))
+    POL["p"] = PPOPolicy(os.path.join(os.path.dirname(os.path.abspath(__file__)), "policies", os.environ.get("WIDE", "wide0")))
 
 
 def job(args):
     from evaluate import CONDS
     from quadruped import Quadruped, run_episode
     cname, seed = args
-    r = run_episode(Quadruped(cond=dict(CONDS[cname]) or {"slope_deg": 0.0}), POL["p"], seed)
+    r = run_episode(Quadruped(cond=dict(CONDS[cname]) or {"slope_deg": 0.0}, start_noise=True), POL["p"], seed)
     r.update(controller="rl_wide", cond=cname, seed=seed)
     return r
 

@@ -4,8 +4,8 @@ None of these settings were varied in #7's training (randomization covered slope
 friction, payload, pushes, actuator delay and motor strength). Each is a modelling choice a
 different simulator, or the real robot, could make differently. All on flat ground.
 
-usage: sim_gap.py <#7 scripts dir> <out.json> [controllers, default hand,rl_flat,rl_random]
-  rl_wide = the policy trained by train_wide.py (policies/wide next to this script)
+usage: sim_gap.py <#7 scripts dir> <out.json> [controllers, default hand,rl_flat,rl_random] [training seed, default 0]
+  rl_wide = the policy trained by train_wide.py (folder policies/$WIDE next to this script, default wide0)
 """
 import json
 import multiprocessing as mp
@@ -18,7 +18,8 @@ import numpy as np
 SCRIPTS = sys.argv[1]
 sys.path.insert(0, SCRIPTS)
 N_EP = 20
-HAND = (3.0, 0.15, 0.6, 0.5, 0.0)   # hand gait chosen in #7
+SEED = sys.argv[4] if len(sys.argv) > 4 else "0"   # which of #7's three trainings
+HAND = (2.5, 0.15, 0.3, -1.0, 0.0)   # hand gait chosen in #7
 
 CHANGES = {
     "そのまま": {},
@@ -39,7 +40,7 @@ def make_env(ch):
 
     class Changed(Quadruped):
         def __init__(self):
-            super().__init__(cond={"slope_deg": 0.0})
+            super().__init__(cond={"slope_deg": 0.0}, start_noise=True)
             m = self.m
             if "timestep" in ch:
                 m.opt.timestep = ch["timestep"]
@@ -59,7 +60,7 @@ def make_env(ch):
         def reset(self, seed=None, options=None):
             o, i = super().reset(seed, options)
             self.nrng = np.random.default_rng(seed)
-            self.obuf = [o] * (self.ch.get("obs_delay", 0) + 1)
+            self.obuf = [o] * self.ch.get("obs_delay", 0)
             return self.obs_out(o), i
 
         def obs_out(self, o):
@@ -86,11 +87,11 @@ def init():
     from evaluate import PPOPolicy
     from quadruped import TrotGait
     POL["hand"] = lambda: TrotGait(*HAND)
-    p1 = PPOPolicy(os.path.join(SCRIPTS, "policies", "flat"))
-    p2 = PPOPolicy(os.path.join(SCRIPTS, "policies", "random"))
+    p1 = PPOPolicy(os.path.join(SCRIPTS, "policies", "flat" + SEED))
+    p2 = PPOPolicy(os.path.join(SCRIPTS, "policies", "random" + SEED))
     POL["rl_flat"] = lambda: p1
     POL["rl_random"] = lambda: p2
-    wide = os.path.join(os.path.dirname(os.path.abspath(__file__)), "policies", "wide")
+    wide = os.path.join(os.path.dirname(os.path.abspath(__file__)), "policies", os.environ.get("WIDE", "wide0"))
     if os.path.exists(os.path.join(wide, "policy.zip")):
         p3 = PPOPolicy(wide)
         POL["rl_wide"] = lambda: p3
