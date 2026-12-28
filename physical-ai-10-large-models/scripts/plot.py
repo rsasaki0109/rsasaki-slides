@@ -1,6 +1,6 @@
 """Figures for #10: accuracy by instruction type (accuracy.png) and an example scene (scene.png).
 
-usage: plot.py pick.json vlm.json scenes.npz img_dir
+usage: plot.py pick.json vlm.json scenes.npz img_dir measured.json
 """
 import json
 import sys
@@ -15,6 +15,7 @@ font_manager.fontManager.addfont("/usr/share/fonts/opentype/ipafont-gothic/ipag.
 plt.rcParams.update({"font.family": "IPAGothic", "font.size": 15})
 BLUE, ORANGE, AQUA, MUTED, GRID, TEXT = "#257de0", "#f47230", "#00b894", "#666666", "#e5e5e5", "#191919"
 pick = json.load(open(sys.argv[1]))["summary"]
+rule = {t: v["measured"] for t, v in json.load(open(sys.argv[5]))["summary"].items()}
 vlm = json.load(open(sys.argv[2]))["summary"]
 types = ["colour", "shape", "colour+shape", "left/right", "near/far", "size"]
 labels = ["色", "形", "色＋形", "左右", "遠近", "大きさ"]
@@ -22,7 +23,7 @@ fig, ax = plt.subplots(figsize=(12, 5.2), dpi=150)
 x = np.arange(len(types)); w = 0.26
 series = [("CLIP（切り抜き）", BLUE, [pick[t]["clip"] for t in types]),
           ("対話型モデル（画像全体）", ORANGE, [vlm[t] for t in types]),
-          ("古典の計算（3D の位置）", AQUA, [pick[t]["geometry"] if pick[t]["geometry"] is not None else np.nan for t in types])]
+          ("古典の計算（深度と画素の色）", AQUA, [rule.get(t, np.nan) for t in types])]
 for k, (lab, col, v) in enumerate(series):
     v = 100 * np.array(v, float)
     xs = x + (k - 1) * w
