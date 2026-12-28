@@ -161,7 +161,7 @@ style: |
 - 10 枚おきに **277 枚**、両方の方法で距離を出す
 - 答え：同時に測った **LiDAR**（光で距離を測るセンサ）
 - 車や人は **YOLO**（物体検出の定番 OSS）で見つけ、その距離も比べる
-- 計算は GPU なしの CPU（3 スレッド）
+- 計算は GPU なしの CPU（4 スレッド）
 
 <span class="credit">KITTI raw 2011_09_30 drive 0018（odometry 05 番）。カラーカメラ 2 台、間隔 0.54 m。LiDAR 1 回転分を画像に重ね、1 枚あたり約 2 万点で比較</span>
 
@@ -176,16 +176,16 @@ style: |
 | | カメラ 2 台 | カメラ 1 台＋AI |
 |---|---:|---:|
 | 誤差（10 m 以内の物） | **0.07 m** | 0.71 m |
-| 誤差（20–40 m） | **0.75 m** | 3.6 m |
-| 誤差（40–80 m） | **2.5 m** | 8.9 m |
-| 誤差 10% 以内に入った割合 | **90%** | 46% |
-| 距離を出せた画素の割合 | 80% | **100%** |
-| 1 枚の計算時間（CPU） | **0.14 秒** | 2.9 秒 |
+| 誤差（20–40 m） | **0.78 m** | 3.6 m |
+| 誤差（40–80 m） | **2.6 m** | 8.9 m |
+| 誤差 10% 以内だった画素 | **78%** | 46% |
+| 距離を出せた画素 | 88% | **100%** |
+| 1 枚の計算時間（CPU） | **0.17 秒** | 2.1 秒 |
 
 - 近くでは 10 倍、遠くでも 3〜5 倍、三角測量のほうが正確
-- AI は全部の画素に答えを出す。三角測量は 2 割が「測れない」
+- AI は全部の画素に答えを出す。三角測量は約 1 割が「測れない」
 
-<span class="credit">誤差は LiDAR の点ごとの |推定 − 答え| の中央値。距離帯は答えの距離。「測れた割合」は答えのある画素のうち推定値が出た割合</span>
+<span class="credit">誤差は、距離を出せた画素の |推定 − 答え| の中央値。割合は LiDAR の答えがある画素が分母で、測れない画素は 10% 以内に数えない</span>
 
 <!-- 75秒 / 累計 7:00 -->
 
@@ -193,7 +193,7 @@ style: |
 
 # 離れるほど、差が開く
 
-![h:430](img/error_vs_distance.png)
+![h:400](img/error_vs_distance.png)
 
 <span class="credit">5 m ごとの誤差の中央値。どちらも遠くほど悪くなるが、AI は 15 m 以内でも 0.6〜2 m 外す</span>
 
@@ -203,52 +203,54 @@ style: |
 
 <!-- _class: small-text -->
 
-# 前の車までの距離
+# 前の車までの距離も、三角測量が正確
 
-| 車までの本当の距離 | 台数 | カメラ 2 台 | カメラ 1 台＋AI |
+| 車までの本当の距離 | 延べ台数 | カメラ 2 台 | カメラ 1 台＋AI |
 |---|---:|---:|---:|
 | 15 m 未満 | 157 | **0.19 m** | 0.85 m |
-| 15–30 m | 114 | **0.57 m** | 2.0 m（1 割は 5.9 m 以上） |
+| 15–30 m | 114 | **0.58 m** | 2.0 m（1 割は 5.9 m 以上） |
 | 30 m 以上 | 43 | **1.3 m** | 5.5 m |
 
 - 時速 50 km で止まるには、だいたい 25 m 要る
 - その距離で、AI は 2 m 前後、悪いと 6 m 外す
 
-<span class="credit">YOLO11n が自信 0.5 以上で見つけた車・トラック。枠の中央半分の距離の中央値を比べた。三角測量は 314 台中 23 台で「測れない」（次ページ）</span>
+<span class="credit">YOLO11n が自信 0.5 以上で見つけた車・トラック。枠の中央半分の距離の中央値を比べた。同じ車も写るたびに数える。止まる距離は新潟県警察「速度管理指針」（反応 0.75 秒、乾いた路面）の 24.5 m</span>
 
 <!-- 60秒 / 累計 8:45 -->
 
 ---
 
-# 1 枚で見ると
+# 48 m 先の車を、AI は 59 m と答えた
 
-![h:540](img/frame500.png)
+![h:470](img/frame500.png)
 
-<!-- 45秒 / 累計 9:30 / 奥の 48 m の車を AI は 59 m と言う。左の車は三角測量では測れない -->
+<!-- 45秒 / 累計 9:30 / 奥の 48 m の車を AI は 59 m と言う -->
 
 ---
 
 <!-- _class: small-text -->
 
-# 三角測量の弱点：見えない帯がある
+# 三角測量の弱点：画像の端
 
 <div class="cols">
 <div>
 
-- 測れなかった 23 台は **全部、画像の左端**
-- 左端は、右のカメラにちゃんと写っていない（2 台の視野の重なり不足）
-- 近い物ほど左右のずれが大きく、この帯に入りやすい
-- AI は 100% 答える。でも **「答えが出る」と「正しい」は別**
+- 10% 以上外した割合
+  - 端にかかる車：**27%**
+  - それ以外：**3%**
+- 左端の近い物は、右のカメラに写りきらない
+- 端で切れた車は、枠に背景が混ざる
+- それでも AI（端 58%、それ以外 53%）より外さない
 
 </div>
 <div>
 
-![](img/blind_band.png)
+![](img/image_edge.png)
 
 </div>
 </div>
 
-<span class="credit">右図：277 枚で YOLO が見つけた車 314 台の枠の中心（背景は 500 枚目）。今回の設定（最大ずれ 192 画素）では、左端 192 画素は計算しない。2 台の間隔が広いほど、帯は広がる</span>
+<span class="credit">右図：YOLO が見つけた車 延べ 314 台の枠の中心（背景は 500 枚目）。左右の端にかかる車は 64 台。背景が混ざると、LiDAR の答えもずれる。StereoSGBM が左端も計算するよう、画像の左に余白を足した</span>
 
 <!-- 60秒 / 累計 10:30 -->
 
@@ -260,7 +262,7 @@ style: |
 
 - 同じ画像の中央を 2 倍に拡大して AI に渡した（望遠レンズに替えた状態）
 
-<div class="cols" style="grid-template-columns: 1.25fr 1fr">
+<div class="cols" style="grid-template-columns: 1.45fr 1fr">
 <div>
 
 | | 10% 以内 | 推定÷答え |
@@ -268,7 +270,7 @@ style: |
 | AI（元の画像） | 41% | 1.09 |
 | AI（2 倍に拡大） | **1%** | **0.56** |
 | 倍率で割り戻す | 30% | 1.12 |
-| カメラ 2 台 | 90% | 1.01 |
+| カメラ 2 台 | 83% | 1.01 |
 
 </div>
 <div>
@@ -281,13 +283,13 @@ style: |
 - 大きく写る → 近いと思い込む。**どんなカメラか** を AI は知らない
 - 三角測量は、レンズの値を入れ直せば変わらない
 
-<span class="credit">比較は中央の同じ画素だけ。「推定 ÷ 答え」は中央値（1 なら正しい、0.5 なら半分の距離と答えた）。カメラの焦点距離を入力に取るモデル（Metric3D、UniDepth など）もあるが今回は試していない</span>
+<span class="credit">中央の同じ画素で比較。「推定 ÷ 答え」は中央値（1 なら正しい）。焦点距離を入力に取る AI（Metric3D など）は試していない</span>
 
 <!-- 75秒 / 累計 11:45 / カメラを交換したら、AI の距離は検証し直し -->
 
 ---
 
-# 正直に：この比較の限界
+# 比べた AI は、小さいモデル 1 つだけ
 
 - 不利：一番小さいモデルを CPU で動かした
   - 大きいモデルや、GPU での速度は測っていない
@@ -309,9 +311,9 @@ style: |
 - 今日の実験そのものが例：車を YOLO で見つけ、距離は三角測量で測った
 - 自作の visloc-rs も同じ考え方
   - 学習した特徴点で左右・前後の画像を対応づけ、位置は三角測量で計算
-  - KITTI 05 の 2.2 km を誤差 約 1.8 m で走り切る
+  - KITTI 05 の 2.2 km を、位置のズレ 0.85 m で走り切る
 
-<span class="credit">visloc-rs は SuperPoint＋LightGlue（学習した特徴点の検出と対応づけの OSS）を使用。誤差は正解軌跡との ATE（全体を最もよく重ねたときの位置誤差の平均）</span>
+<span class="credit">visloc-rs は SuperPoint＋LightGlue（学習した特徴点の検出と対応づけの OSS）を使用。位置のズレは第1回と同じ測り方（軌跡を正解に重ね、位置のズレを二乗平均。ループ閉じ込みあり）</span>
 
 <!-- 60秒 / 累計 13:45 -->
 
@@ -335,7 +337,7 @@ style: |
 - 見る・決める・動かすは誰でも同じ形。**見る** の間違いは後ろで取り返せない
 - ロボットが画像から最後に欲しいのは **距離**
 - 2.2 km で答え合わせすると、三角測量は AI より **3〜10 倍正確**
-- 三角測量は 2 割「測れない」。視野の重ならない端は見えない
+- 三角測量は約 1 割が「測れない」。画像の端も苦手
 - AI は全部答えるが、**レンズが変わると距離が半分** になった
 - 見つけるのは AI、測るのは幾何、と混ぜるのが今の現実解
 
@@ -360,19 +362,21 @@ style: |
 # 試してみてください
 
 ```bash
+git clone https://github.com/rsasaki0109/rsasaki-slides
+cd rsasaki-slides/physical-ai-03-perception
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pip install transformers ultralytics opencv-python-headless remotezip
-# KITTI raw 0018 から 10 枚おきに画像 2 台分と LiDAR を取得
-python scripts/fetch.py raw 10 0 1
-cp calib_cam_to_cam.txt calib_velo_to_cam.txt raw/   # 2011_09_30_calib.zip
-python scripts/evaluate.py raw out    # CPU で約 45 分
+python scripts/fetch.py raw 10 0 1    # KITTI の画像と LiDAR、約 1 GB
+curl -O https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_calib.zip
+unzip -j 2011_09_30_calib.zip -d raw
+python scripts/evaluate.py raw out    # CPU で約 20 分
 python scripts/analyze.py out
 ```
 
 - github.com/DepthAnything/Depth-Anything-V2 ・ github.com/ultralytics/ultralytics
 - github.com/opencv/opencv ・ github.com/rsasaki0109/visloc-rs
 
-<span class="credit">Depth Anything V2 Small は Apache-2.0、Ultralytics YOLO は AGPL-3.0</span>
+<span class="credit">詳しい手順は scripts/README.md。Depth Anything V2 Small は Apache-2.0、Ultralytics YOLO は AGPL-3.0</span>
 
 <!-- 30秒 / 累計 16:15 -->
 

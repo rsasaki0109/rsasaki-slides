@@ -29,7 +29,7 @@ for mi, name in enumerate(names):
         c, med, rel, p90, ratio, w10 = stats(s[:, 2], s[:, 3])
         print(f"{name:10s} {lo:2d}-{hi:2d} m n={len(s):8d} cov {c:.2f} med {med:5.2f} rel {rel:.3f} p90 {p90:6.2f} ratio {ratio:.3f} within10% {w10:.2f}")
     c, med, rel, p90, ratio, w10 = stats(q[:, 2], q[:, 3])
-    print(f"{name:10s} all     cov {c:.2f} med {med:5.2f} rel {rel:.3f} p90 {p90:6.2f} ratio {ratio:.3f} within10% {w10:.2f}")
+    print(f"{name:10s} all     cov {c:.2f} med {med:5.2f} rel {rel:.3f} p90 {p90:6.2f} ratio {ratio:.3f} within10% {w10:.2f} (counting unmeasured pixels as misses: {w10 * c:.2f})")
 
 print("\n== zoom 2x (same pixels: central crop)")
 z = p[p[:, 1] == 2]
@@ -61,3 +61,13 @@ for name in ("sgbm", "da_mono"):
     e = np.array([abs(o[name] - o["true"]) for o in people if o[name]])
     if len(e):
         print("people", name, len(e), "med", np.median(e).round(2), "max", e.max().round(2))
+
+print("\n== cars whose box touches the left or right edge of the image vs the rest")
+cars = [o for o in objs if o["label"] in ("car", "truck")]
+edge = [o["box"][0] <= 2 or o["box"][2] >= 1223 for o in cars]  # images are 1226 px wide
+for label, sel in [("edge", [o for o, e in zip(cars, edge) if e]), ("rest", [o for o, e in zip(cars, edge) if not e])]:
+    row = f"{label:9s} n={len(sel)}"
+    for name in ("sgbm", "da_mono"):
+        r = np.array([abs(o[name] - o["true"]) / o["true"] if o[name] else np.inf for o in sel])
+        row += f" | {name} over 10% {(r >= 0.1).sum()} ({(r >= 0.1).mean():.0%}) miss {np.isinf(r).sum()}"
+    print(row)

@@ -62,16 +62,18 @@ def lidar_depth(bin_path, P2, T, shape):
     return D
 
 
-def sgbm_depth(left, right, f, baseline):
-    gl = cv2.cvtColor(left, cv2.COLOR_BGR2GRAY)
-    gr = cv2.cvtColor(right, cv2.COLOR_BGR2GRAY)
+def sgbm_depth(left, right, f, baseline, num_disp=192):
+    # OpenCV skips the leftmost num_disp columns. Pad both images on the left by
+    # that much, so that the whole left image is searched.
+    gl, gr = [cv2.copyMakeBorder(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), 0, 0, num_disp, 0,
+                                 cv2.BORDER_CONSTANT) for im in (left, right)]
     block = 5
-    m = cv2.StereoSGBM_create(minDisparity=0, numDisparities=192, blockSize=block,
+    m = cv2.StereoSGBM_create(minDisparity=0, numDisparities=num_disp, blockSize=block,
                               P1=8 * block * block, P2=32 * block * block,
                               disp12MaxDiff=1, uniquenessRatio=10,
                               speckleWindowSize=100, speckleRange=2,
                               mode=cv2.STEREO_SGBM_MODE_SGBM_3WAY)
-    disp = m.compute(gl, gr).astype(np.float32) / 16.0
+    disp = m.compute(gl, gr)[:, num_disp:].astype(np.float32) / 16.0
     D = np.zeros_like(disp)
     ok = disp > 0.5
     D[ok] = f * baseline / disp[ok]
