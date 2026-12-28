@@ -1,0 +1,6 @@
+rl_flat   押される 30 N    first 20: 0/20   all: 0/1000 (0.0%)
+rl_random 押される 30 N    first 20: 1/20   all: 8/1000 (0.8%)
+rl_flat   押される 40 N    first 20: 0/20   all: 0/1000 (0.0%)
+rl_random 押される 40 N    first 20: 1/20   all: 8/1000 (0.8%)
+rl_flat   押される 50 N    first 20: 1/20   all: 27/1000 (2.7%)
+rl_random 押される 50 N    first 20: 1/20   all: 8/1000 (0.8%)

@@ -1,4 +1,4 @@
-"""Figures for #9 experiment 3 (real vs simulated laser in #8's particle filter).
+"""Figures for #9 experiment 3 (real vs simulated LiDAR in #8's particle filter).
 
   pf_scans.png        one localization scan, real vs simulated, on the map (same pose); median ranges
   pf_real_vs_sim.png  found out of 20 runs per particle count (#8 pf_result.json vs pf_sim_result.json)

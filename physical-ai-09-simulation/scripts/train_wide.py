@@ -6,7 +6,7 @@ constant 0.02-0.08 s), motor stiffness (kp x0.5-1.2), body centre of mass (+-3 c
 sensor noise (0-0.05) and sensor delay (0 or 0.02 s).
 
 usage: train_wide.py <#7 scripts dir> <steps> <out_dir> [init_policy_dir]
-  init_policy_dir: start from an already trained policy (e.g. #7's policies/random) and keep
+  init_policy_dir: start from an already trained policy (e.g. #7's policies/random0) and keep
   practising with the wider settings (fine-tuning), instead of starting from scratch.
 """
 import os
@@ -26,7 +26,7 @@ torch.set_num_threads(1)
 
 class WideQuadruped(Quadruped):
     def __init__(self, seed=None):
-        super().__init__(randomize=True, seed=seed)
+        super().__init__(randomize=True, seed=seed, start_noise=True)
         m = self.m
         self.b_damp = m.dof_damping.copy()
         self.b_solref = m.geom_solref.copy()
@@ -48,7 +48,7 @@ class WideQuadruped(Quadruped):
         m.body_ipos[:] = self.b_ipos
         m.body_ipos[self.torso, 0] += r.uniform(-0.03, 0.03)
         self.noise = r.uniform(0, 0.05)
-        self.obuf = [o] * (1 + int(r.random() < 0.5))
+        self.obuf = [o] * int(r.random() < 0.5)
         return self.obs_out(o), i
 
     def obs_out(self, o):
