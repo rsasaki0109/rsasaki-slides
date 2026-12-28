@@ -47,12 +47,10 @@ for key, col, lab in spec:
     ns = sorted(int(n) for n in r[key])
     a = [r[key][str(n)]["auc"] for n in ns]
     ax.plot(ns, a, color=col, lw=2, marker="o", ms=7, label=lab)
-ax.set_xscale("log"); ax.set_xticks([30, 100, 300, 1000, 3000, 10000, 20000])
-ax.set_xticklabels(["30", "100", "300", "1000", "3000", "1万", "2万"])
-ax.set_ylim(0.6, 1.0)
+ax.set_xscale("log"); ax.set_xticks([100, 300, 1000, 3000, 10000, 20000])
+ax.set_xticklabels(["100", "300", "1000", "3000", "1万", "2万"])
+ax.set_ylim(0.75, 1.0)
 ax.set_xlabel("学習に使った把持の試行数"); ax.set_ylabel("良い把持を見分ける力（AUC）")
-ax.axvspan(25, 400, color="#f0f0f0", zorder=0)
-ax.text(100, 0.985, "少ないデータ", ha="center", va="top", color=MUTED, fontsize=14)
 ax.grid(axis="y", color=GRID); ax.set_axisbelow(True)
 for s in ["top", "right"]:
     ax.spines[s].set_visible(False)
