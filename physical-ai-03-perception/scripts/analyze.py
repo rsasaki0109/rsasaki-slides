@@ -62,9 +62,10 @@ for name in ("sgbm", "da_mono"):
     if len(e):
         print("people", name, len(e), "med", np.median(e).round(2), "max", e.max().round(2))
 
-print("\n== cars whose box touches the left edge of the image vs the rest")
+print("\n== cars whose box touches the left or right edge of the image vs the rest")
 cars = [o for o in objs if o["label"] in ("car", "truck")]
-for label, sel in [("left edge", [o for o in cars if o["box"][0] <= 2]), ("rest", [o for o in cars if o["box"][0] > 2])]:
+edge = [o["box"][0] <= 2 or o["box"][2] >= 1223 for o in cars]  # images are 1226 px wide
+for label, sel in [("edge", [o for o, e in zip(cars, edge) if e]), ("rest", [o for o, e in zip(cars, edge) if not e])]:
     row = f"{label:9s} n={len(sel)}"
     for name in ("sgbm", "da_mono"):
         r = np.array([abs(o[name] - o["true"]) / o["true"] if o[name] else np.inf for o in sel])

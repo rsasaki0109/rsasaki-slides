@@ -1,7 +1,7 @@
 """More figures for deck #3 from evaluate.py output and the KITTI frames it used.
 
   stereo_shift.png   the same road sign in the left / right camera: the pixel shift gives the distance
-  blind_band.png     where the 314 detected cars sit in the image; the 23 stereo could not measure
+  image_edge.png     where the 314 detected cars sit in the image, and which ones stereo got wrong
   zoom_ratio.png     estimate / LiDAR answer on the same central pixels: AI on the original image,
                      AI on the 2x zoomed image, stereo
 
@@ -60,31 +60,26 @@ fig.tight_layout(rect=(0, 0.07, 1, 1), w_pad=0.6)
 fig.savefig(f"{img}/stereo_shift.png", bbox_inches="tight")
 plt.close(fig)
 
-# 2. where the cars are in the image, and which ones stereo could not measure ----------------
+# 2. where the cars are in the image, and which ones stereo got wrong by 10% or more --------
 objs = [o for o in json.load(open(f"{out}/objects.json")) if o["label"] in ("car", "truck")]
-miss = [o for o in objs if not o["sgbm"]]
-print("cars", len(objs), "not measured by stereo", len(miss), "left edge of those boxes <192 px:",
-      sum(o["box"][0] < 192 for o in miss))
+bad = [o for o in objs if not o["sgbm"] or abs(o["sgbm"] / o["true"] - 1) >= 0.1]
+print("cars", len(objs), "stereo off by 10% or more", len(bad))
 k = "0000000500"
 im = rgb(f"{raw}/image_02/{k}.png")
 H, W = im.shape[:2]
 fig, ax = plt.subplots(figsize=(6.4, 3.1), dpi=250)
 ax.imshow((im * 0.55 + 255 * 0.45).astype(np.uint8))
-ax.axvspan(0, 192, color=MONO, alpha=0.18, lw=0)
-ax.axvline(192, color=MONO, lw=1.5)
-for o in objs:
+for o in sorted(objs, key=lambda o: o in bad):
     x0, y0, x1, y1 = o["box"]
-    ok = bool(o["sgbm"])
+    ok = o not in bad
     ax.plot((x0 + x1) / 2, (y0 + y1) / 2, "o", ms=4.5 if ok else 6.5, color=STEREO if ok else MONO,
-            mec="white", mew=0.6, alpha=0.75 if ok else 1.0, zorder=3 if not ok else 2)
-ax.text(96, 14, "右の\nカメラに\n写らない\n帯", ha="center", va="top", fontsize=13, color=INK,
-        bbox=dict(fc="white", ec="none", alpha=0.8, pad=2))
-ax.plot([], [], "o", ms=8, color=STEREO, label=f"測れた車（{len(objs) - len(miss)} 台）")
-ax.plot([], [], "o", ms=9, color=MONO, label=f"測れなかった車（{len(miss)} 台）")
+            mec="white", mew=0.6, alpha=0.75 if ok else 1.0)
+ax.plot([], [], "o", ms=8, color=STEREO, label=f"10% 以内（{len(objs) - len(bad)} 台）")
+ax.plot([], [], "o", ms=9, color=MONO, label=f"10% 以上外した（{len(bad)} 台）")
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.01), ncol=2, fontsize=14, frameon=False, handletextpad=0.2)
 ax.set_xlim(0, W); ax.set_ylim(H, 0); ax.axis("off")
 fig.tight_layout()
-fig.savefig(f"{img}/blind_band.png", bbox_inches="tight")
+fig.savefig(f"{img}/image_edge.png", bbox_inches="tight")
 plt.close(fig)
 
 # 3. zoom: estimate / answer on the same central pixels -------------------------------------
@@ -105,12 +100,12 @@ for label, e, c, xy, ha in series:
     ok = e > 0
     r = e[ok] / t[ok]
     h, _ = np.histogram(r, bins=bins)
-    h = h / ok.sum() * 100
+    h = h / len(t) * 100  # pixels without an estimate count as misses
     ymax = max(ymax, h.max())
     xc = np.sqrt(bins[:-1] * bins[1:])
     ax.fill_between(xc, h, color=c, alpha=0.18, lw=0)
     ax.plot(xc, h, color=c, lw=2)
-    med = float(np.median(r)); w10 = float((np.abs(r - 1) < 0.1).mean())
+    med = float(np.median(r)); w10 = float((np.abs(r - 1) < 0.1).sum() / len(t))
     ax.text(xy[0], xy[1], f"{label}\n中央値 {med:.2f}\n10% 以内 {w10:.0%}", ha=ha, va="bottom", fontsize=15, color=c)
     print(f"{label}: median ratio {med:.3f}, within 10% {w10:.3f}, n {ok.sum()}")
 ax.set_xscale("log")

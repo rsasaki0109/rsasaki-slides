@@ -1,6 +1,6 @@
 # 第3回の数字を再現する
 
-GPU は要りません。ダウンロードは約 1 GB、計算は CPU 3 スレッドで 30 分ほどです。
+GPU は要りません。ダウンロードは約 1 GB、計算は CPU 4 スレッドで 20 分ほどです。
 
 ```bash
 git clone https://github.com/rsasaki0109/rsasaki-slides
@@ -19,7 +19,7 @@ curl -O https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data/2011_09_30_cali
 unzip -j 2011_09_30_calib.zip -d raw
 
 # 4. 距離を出して、LiDAR と比べる
-OMP_NUM_THREADS=3 python scripts/evaluate.py raw out
+python scripts/evaluate.py raw out
 python scripts/analyze.py out
 ```
 
