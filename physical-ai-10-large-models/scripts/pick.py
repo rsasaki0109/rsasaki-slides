@@ -18,17 +18,20 @@ import torch
 from PIL import Image
 from transformers import CLIPModel, CLIPProcessor
 
+from pick_geometry import geometry
+
 d = np.load(sys.argv[1])
 scenes = json.loads(str(d["scenes"]))
 name = sys.argv[3] if len(sys.argv) > 3 else "openai/clip-vit-base-patch16"
 torch.set_num_threads(4)
 model = CLIPModel.from_pretrained(name).eval()
 proc = CLIPProcessor.from_pretrained(name)
+RGB, MASK = d["rgb"], d["mask"]
 GEOM = {"left/right", "near/far", "size"}
 
 
 def crops(k):
-    rgb, mask = d["rgb"][k], d["mask"][k]
+    rgb, mask = RGB[k], MASK[k]
     out = []
     for i in range(4):
         ys, xs = np.nonzero(mask == i)
@@ -37,17 +40,6 @@ def crops(k):
         box = [int(max(cx - h, 0)), int(max(cy - h, 0)), int(min(cx + h, rgb.shape[1])), int(min(cy + h, rgb.shape[0]))]
         out.append(Image.fromarray(rgb).crop(box))
     return out
-
-
-def geometry(objs, text):
-    xs = [o["x"] for o in objs]; ys = [o["y"] for o in objs]; vs = [o["vol"] for o in objs]
-    if "leftmost" in text: return int(np.argmin(xs))
-    if "rightmost" in text: return int(np.argmax(xs))
-    if "closest" in text: return int(np.argmin(ys))
-    if "farthest" in text: return int(np.argmax(ys))
-    if "biggest" in text: return int(np.argmax(vs))
-    if "smallest" in text: return int(np.argmin(vs))
-    return None
 
 
 res = []
@@ -62,7 +54,8 @@ with torch.no_grad():
             c = int(np.argmax(lg))
             g = geometry(sc["objs"], text)
             h = g if qt in GEOM else c
-            res.append(dict(scene=k, type=qt, text=text, target=tgt, clip=c, geometry=g, hybrid=h))
+            res.append(dict(scene=k, type=qt, text=text, target=tgt, clip=c, geometry=g, hybrid=h,
+                            scores=[round(float(v), 3) for v in lg]))
 sec = (time.time() - t0) / len(scenes)
 types = ["colour", "shape", "colour+shape", "left/right", "near/far", "size"]
 summary = {}
