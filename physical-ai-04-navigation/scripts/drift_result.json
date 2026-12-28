@@ -1,79 +1,40 @@
 {
- "imu_only": {
-  "ape_rmse_m": 1606.521,
+ "lidar_slam": {
+  "ape_rmse_m": 1.795,
   "10m": {
-   "side_median": 5.924,
-   "side_p95": 101.232,
-   "total_median": 10.208,
-   "n": 572
-  },
-  "25m": {
-   "side_median": 13.058,
-   "side_p95": 168.789,
-   "total_median": 26.572,
-   "n": 569
-  },
-  "50m": {
-   "side_median": 23.384,
-   "side_p95": 278.633,
-   "total_median": 52.328,
-   "n": 565
-  },
-  "100m": {
-   "side_median": 33.272,
-   "side_p95": 506.768,
-   "total_median": 98.5,
-   "n": 555
-  },
-  "200m": {
-   "side_median": 60.9,
-   "side_p95": 985.65,
-   "total_median": 193.992,
-   "n": 535
-  },
-  "400m": {
-   "side_median": 134.282,
-   "side_p95": 1682.798,
-   "total_median": 429.706,
-   "n": 471
-  }
- },
- "kiss_icp": {
-  "ape_rmse_m": 3.366,
-  "10m": {
-   "side_median": 0.051,
-   "side_p95": 0.147,
-   "total_median": 0.088,
+   "side_median": 0.053,
+   "side_p95": 0.117,
+   "off_lane_pct": 0.02,
    "n": 547
   },
   "25m": {
-   "side_median": 0.117,
-   "side_p95": 0.279,
-   "total_median": 0.184,
+   "side_median": 0.124,
+   "side_p95": 0.239,
+   "off_lane_pct": 0.03,
    "n": 545
   },
   "50m": {
-   "side_median": 0.249,
-   "side_p95": 0.508,
-   "total_median": 0.36,
-   "n": 540
+   "side_median": 0.215,
+   "side_p95": 0.392,
+   "off_lane_pct": 0.06,
+   "n": 541
   },
   "100m": {
-   "side_median": 0.51,
-   "side_p95": 1.091,
-   "total_median": 0.848,
+   "side_median": 0.351,
+   "side_p95": 0.616,
+   "off_lane_pct": 0.13,
    "n": 531
   },
   "200m": {
-   "side_median": 1.064,
-   "side_p95": 2.699,
-   "total_median": 2.221,
+   "side_median": 0.463,
+   "side_p95": 1.208,
+   "off_lane_pct": 0.77,
    "n": 512
   },
   "400m": {
-   "side_median": 1.834,
-   "side_p95": 5.913,
-   "total_median": 3.86,
+   "side_median": 0.444,
+   "side_p95": 1.871,
+   "off_lane_pct": 2.47,
    "n": 450
   }
  },
@@ -82,116 +43,193 @@
   "10m": {
    "side_median": 0.056,
    "side_p95": 0.163,
-   "total_median": 0.093,
+   "off_lane_pct": 0.02,
    "n": 547
   },
   "25m": {
    "side_median": 0.119,
    "side_p95": 0.291,
-   "total_median": 0.181,
+   "off_lane_pct": 0.03,
    "n": 545
   },
   "50m": {
    "side_median": 0.235,
    "side_p95": 0.521,
-   "total_median": 0.348,
+   "off_lane_pct": 0.09,
    "n": 540
   },
   "100m": {
    "side_median": 0.44,
    "side_p95": 0.951,
-   "total_median": 0.745,
+   "off_lane_pct": 0.45,
    "n": 531
   },
   "200m": {
    "side_median": 0.798,
    "side_p95": 2.489,
-   "total_median": 1.829,
+   "off_lane_pct": 2.04,
    "n": 512
   },
   "400m": {
    "side_median": 1.25,
    "side_p95": 4.86,
-   "total_median": 2.657,
+   "off_lane_pct": 9.3,
    "n": 450
   }
  },
- "lidar_slam": {
-  "ape_rmse_m": 2.522,
+ "kiss_icp": {
+  "ape_rmse_m": 3.366,
   "10m": {
-   "side_median": 0.053,
-   "side_p95": 0.158,
-   "total_median": 0.091,
+   "side_median": 0.051,
+   "side_p95": 0.147,
+   "off_lane_pct": 0.02,
    "n": 547
   },
   "25m": {
    "side_median": 0.117,
-   "side_p95": 0.284,
-   "total_median": 0.188,
+   "side_p95": 0.279,
+   "off_lane_pct": 0.03,
    "n": 545
   },
   "50m": {
-   "side_median": 0.239,
-   "side_p95": 0.5,
-   "total_median": 0.359,
+   "side_median": 0.249,
+   "side_p95": 0.508,
+   "off_lane_pct": 0.09,
    "n": 540
   },
   "100m": {
-   "side_median": 0.453,
-   "side_p95": 0.974,
-   "total_median": 0.795,
+   "side_median": 0.51,
+   "side_p95": 1.091,
+   "off_lane_pct": 0.49,
    "n": 531
   },
   "200m": {
-   "side_median": 0.883,
-   "side_p95": 2.275,
-   "total_median": 1.958,
+   "side_median": 1.064,
+   "side_p95": 2.699,
+   "off_lane_pct": 2.73,
    "n": 512
   },
   "400m": {
-   "side_median": 1.254,
-   "side_p95": 4.044,
-   "total_median": 3.311,
+   "side_median": 1.834,
+   "side_p95": 5.913,
+   "off_lane_pct": 14.12,
    "n": 450
   }
  },
  "lidar_slam_yaw5": {
-  "ape_rmse_m": 2.593,
+  "ape_rmse_m": 1.847,
   "10m": {
-   "side_median": 0.954,
-   "side_p95": 1.055,
-   "total_median": 0.967,
+   "side_median": 0.949,
+   "side_p95": 1.033,
+   "off_lane_pct": 1.56,
    "n": 547
   },
   "25m": {
-   "side_median": 2.316,
-   "side_p95": 2.459,
-   "total_median": 2.334,
+   "side_median": 2.299,
+   "side_p95": 2.441,
+   "off_lane_pct": 8.67,
    "n": 545
   },
   "50m": {
-   "side_median": 4.563,
-   "side_p95": 4.785,
-   "total_median": 4.602,
-   "n": 540
+   "side_median": 4.533,
+   "side_p95": 4.758,
+   "off_lane_pct": 30.2,
+   "n": 541
   },
   "100m": {
-   "side_median": 8.897,
-   "side_p95": 9.474,
-   "total_median": 9.029,
+   "side_median": 8.764,
+   "side_p95": 9.344,
+   "off_lane_pct": 50.99,
    "n": 531
   },
   "200m": {
-   "side_median": 13.554,
-   "side_p95": 19.133,
-   "total_median": 16.58,
+   "side_median": 12.867,
+   "side_p95": 18.44,
+   "off_lane_pct": 66.43,
    "n": 512
   },
   "400m": {
-   "side_median": 11.949,
-   "side_p95": 36.365,
-   "total_median": 20.914,
+   "side_median": 11.308,
+   "side_p95": 35.063,
+   "off_lane_pct": 75.67,
    "n": 450
+  }
+ },
+ "lidar_slam_yaw-5": {
+  "ape_rmse_m": 1.644,
+  "10m": {
+   "side_median": 0.857,
+   "side_p95": 0.941,
+   "off_lane_pct": 1.21,
+   "n": 547
+  },
+  "25m": {
+   "side_median": 2.077,
+   "side_p95": 2.225,
+   "off_lane_pct": 10.54,
+   "n": 545
+  },
+  "50m": {
+   "side_median": 4.1,
+   "side_p95": 4.389,
+   "off_lane_pct": 25.24,
+   "n": 541
+  },
+  "100m": {
+   "side_median": 8.063,
+   "side_p95": 8.655,
+   "off_lane_pct": 42.13,
+   "n": 531
+  },
+  "200m": {
+   "side_median": 11.38,
+   "side_p95": 16.74,
+   "off_lane_pct": 58.12,
+   "n": 512
+  },
+  "400m": {
+   "side_median": 10.279,
+   "side_p95": 30.656,
+   "off_lane_pct": 69.08,
+   "n": 450
+  }
+ },
+ "imu": {
+  "10m": {
+   "side_median": 0.036,
+   "side_p95": 0.214,
+   "off_lane_pct": 0.09,
+   "n": 572
+  },
+  "25m": {
+   "side_median": 0.097,
+   "side_p95": 0.538,
+   "off_lane_pct": 0.15,
+   "n": 569
+  },
+  "50m": {
+   "side_median": 0.253,
+   "side_p95": 1.402,
+   "off_lane_pct": 0.72,
+   "n": 565
+  },
+  "100m": {
+   "side_median": 0.798,
+   "side_p95": 5.049,
+   "off_lane_pct": 5.61,
+   "n": 554
+  },
+  "200m": {
+   "side_median": 3.659,
+   "side_p95": 27.091,
+   "off_lane_pct": 21.82,
+   "n": 535
+  },
+  "400m": {
+   "side_median": 17.42,
+   "side_p95": 120.654,
+   "off_lane_pct": 48.39,
+   "n": 471
   }
  }
 }

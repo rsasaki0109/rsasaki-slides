@@ -1,5 +1,8 @@
-"""Chart of off_lane_result.txt: share of the route where the car would leave its room."""
-import re
+"""Chart of drift_result.json: share of the route where the car would leave its room.
+
+usage: plot_off_lane.py <drift_result.json> <out.png>
+"""
+import json
 import sys
 
 import matplotlib
@@ -9,11 +12,9 @@ from matplotlib import font_manager
 
 font_manager.fontManager.addfont("/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf")
 plt.rcParams["font.family"] = "IPAGothic"
-rows = {}
-for line in open(sys.argv[1]):
-    name, rest = line.split(" ", 1)
-    rows[name] = [(int(a), float(b)) for a, b in re.findall(r"(\d+)m ([\d.]+)%", rest)]
-series = [("imu_only", "IMU だけ", "#6a4ce2"), ("lidar_slam_yaw5", "取り付けが 5° ずれた lidar_slam", "#f47230"),
+rows = {name: [(int(k[:-1]), v["off_lane_pct"]) for k, v in r.items() if k != "ape_rmse_m"]
+        for name, r in json.load(open(sys.argv[1])).items()}
+series = [("imu", "IMU だけ", "#6a4ce2"), ("lidar_slam_yaw5", "取り付けが 5° ずれた lidar_slam", "#f47230"),
           ("lidar_slam", "lidar_slam（LiDAR＋IMU）", "#257de0")]
 fig, ax = plt.subplots(figsize=(8, 4.6), dpi=200)
 for key, label, c in series:
@@ -24,7 +25,7 @@ ax.set_xscale("log")
 ax.set_xticks([10, 25, 50, 100, 200, 400]); ax.set_xticklabels(["10", "25", "50", "100", "200", "400"])
 ax.set_xlim(8, 1600)
 ax.set_ylim(0, 100)
-ax.set_xlabel("地図と照合し直す間隔 (m)", color="#666666")
+ax.set_xlabel("地図と見比べる間隔 (m)", color="#666666")
 ax.set_ylabel("はみ出す地点の割合 (%)", color="#666666")
 ax.grid(color="#e5e5e5", lw=0.8)
 for s in ("top", "right"):
