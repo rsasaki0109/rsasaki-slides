@@ -46,3 +46,11 @@ mpc believes 0.3 1.0 0.3 p95 0.033 max 0.133 rate 0.036
 mpc believes 0.3 1.5 0.1 p95 0.295 max 0.500 rate 0.347
 mpc believes 0.3 1.5 0.2 p95 0.420 max 0.671 rate 0.362
 mpc believes 0.3 1.5 0.3 p95 0.123 max 0.285 rate 0.158
+mpc blind, gentle 1.0 0.0 p95 0.088 max 0.237 rate 0.023
+mpc blind, gentle 1.0 0.1 p95 0.116 max 0.245 rate 0.024
+mpc blind, gentle 1.0 0.2 p95 0.180 max 0.322 rate 0.028
+mpc blind, gentle 1.0 0.3 p95 0.281 max 0.562 rate 0.046
+mpc blind, gentle 1.5 0.0 p95 0.145 max 0.225 rate 0.032
+mpc blind, gentle 1.5 0.1 p95 0.180 max 0.276 rate 0.036
+mpc blind, gentle 1.5 0.2 p95 0.277 max 0.665 rate 0.047
+mpc blind, gentle 1.5 0.3 LOST
