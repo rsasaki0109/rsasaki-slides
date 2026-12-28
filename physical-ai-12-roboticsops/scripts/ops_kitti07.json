@@ -1,63 +1,63 @@
 {
  "repeat0": {
   "change": {},
-  "wall_s": 145.3180546760559,
+  "wall_s": 205.46061515808105,
   "eval": [
-   "ops_repeat0                  poses   1101  APE rmse    0.483 m  max    0.873 m  t_rel 0.660 %"
+   "ops_repeat0                  poses   1101  APE rmse    0.372 m  max    0.693 m  t_rel 0.491 %"
   ]
  },
  "voxel0.9": {
   "change": {
    "voxel_size": 0.9
   },
-  "wall_s": 26.157098531723022,
+  "wall_s": 58.76955962181091,
   "eval": [
-   "ops_voxel0.9                 poses   1101  APE rmse    0.514 m  max    0.965 m  t_rel 0.685 %"
+   "ops_voxel0.9                 poses   1101  APE rmse    0.388 m  max    0.747 m  t_rel 0.528 %"
   ]
  },
  "voxel1.1": {
   "change": {
    "voxel_size": 1.1
   },
-  "wall_s": 22.976678133010864,
+  "wall_s": 57.84154772758484,
   "eval": [
-   "ops_voxel1.1                 poses   1101  APE rmse    0.553 m  max    0.957 m  t_rel 0.681 %"
+   "ops_voxel1.1                 poses   1101  APE rmse    0.342 m  max    0.747 m  t_rel 0.507 %"
   ]
  },
  "corr0.45": {
   "change": {
    "max_correspondence_distance": 0.45
   },
-  "wall_s": 22.849318981170654,
+  "wall_s": 53.59305787086487,
   "eval": [
-   "ops_corr0.45                 poses   1101  APE rmse    0.455 m  max    0.823 m  t_rel 0.651 %"
+   "ops_corr0.45                 poses   1101  APE rmse    0.365 m  max    0.702 m  t_rel 0.490 %"
   ]
  },
  "corr0.55": {
   "change": {
    "max_correspondence_distance": 0.55
   },
-  "wall_s": 20.192339420318604,
+  "wall_s": 52.83698010444641,
   "eval": [
-   "ops_corr0.55                 poses   1101  APE rmse    0.477 m  max    0.845 m  t_rel 0.652 %"
+   "ops_corr0.55                 poses   1101  APE rmse    0.383 m  max    0.669 m  t_rel 0.496 %"
   ]
  },
  "iter50": {
   "change": {
    "max_iterations": 50
   },
-  "wall_s": 22.698712825775146,
+  "wall_s": 53.42613959312439,
   "eval": [
-   "ops_iter50                   poses   1101  APE rmse    0.483 m  max    0.873 m  t_rel 0.660 %"
+   "ops_iter50                   poses   1101  APE rmse    0.372 m  max    0.693 m  t_rel 0.491 %"
   ]
  },
  "minrange1.5": {
   "change": {
    "min_range": 1.5
   },
-  "wall_s": 25.1747829914093,
+  "wall_s": 55.13243579864502,
   "eval": [
-   "ops_minrange1.5              poses   1101  APE rmse    0.484 m  max    0.889 m  t_rel 0.658 %"
+   "ops_minrange1.5              poses   1101  APE rmse    0.368 m  max    0.717 m  t_rel 0.497 %"
   ]
  }
 }

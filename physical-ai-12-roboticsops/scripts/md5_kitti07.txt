@@ -1,0 +1,7 @@
+1f80fca8928742a8e3aee0e7bd2a125e  run_corr0.45/odometry_tum.txt
+0d0b97b96c976a4582b33613600f4dbb  run_corr0.55/odometry_tum.txt
+c4e87b5f27b8d5c0645635aa304f0b18  run_iter50/odometry_tum.txt
+2396435fade94c334fff3f13f6d8cb6b  run_minrange1.5/odometry_tum.txt
+c4e87b5f27b8d5c0645635aa304f0b18  run_repeat0/odometry_tum.txt
+cccb560218662220a8ae1adcfb70df79  run_voxel0.9/odometry_tum.txt
+94ca26c7f6464d4870f4a3ab3b9a30bd  run_voxel1.1/odometry_tum.txt
