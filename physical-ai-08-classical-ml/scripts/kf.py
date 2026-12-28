@@ -17,7 +17,10 @@ Methods:
 Output: kf_result.json (per seed metrics + one trace for plotting)
 
 usage: kf.py <oxts dir> <out.json> [n_seeds]
+  OUTAGES="25-40,50-80" changes when the GPS is lost (seconds). A 100 Hz oxts folder (KITTI
+  "extract" data) is thinned to 10 Hz.
 """
+import datetime
 import glob
 import json
 import os
@@ -27,10 +30,15 @@ import numpy as np
 
 oxts, out = sys.argv[1:3]
 N_SEEDS = int(sys.argv[3]) if len(sys.argv) > 3 else 100
-OUTAGES = [(60.0, 90.0), (150.0, 210.0)]
+OUTAGES = [tuple(float(v) for v in o.split("-")) for o in os.environ.get("OUTAGES", "60-90,150-210").split(",")]
 GPS_SIGMA = 3.0
 
 rows = np.array([np.loadtxt(f) for f in sorted(glob.glob(os.path.join(oxts, "data", "*.txt")))])
+stamp = np.array([datetime.datetime.strptime(l.strip()[:26], "%Y-%m-%d %H:%M:%S.%f").timestamp()
+                  for l in open(os.path.join(oxts, "timestamps.txt")) if l.strip()])
+if len(stamp) == len(rows) and np.median(np.diff(stamp)) < 0.05:   # 100 Hz -> the row nearest to each 0.1 s
+    grid = np.arange(stamp[0], stamp[-1], 0.1)
+    rows = rows[np.abs(stamp[None] - grid[:, None]).argmin(1)]
 lat, lon, yaw = rows[:, 0], rows[:, 1], rows[:, 5]
 vf, wz = rows[:, 8], rows[:, 19]
 R_E = 6378137.0

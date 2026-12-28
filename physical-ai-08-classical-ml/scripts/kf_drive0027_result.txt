@@ -1,0 +1,6 @@
+route length 692 m, duration 116 s
+gps_only {'rmse': 63.33, 'rmse_gps_on': 5.798, 'max_outage': 149.414, 'p95': 139.901, 'final': 3.854}
+dead_reck {'rmse': 14.183, 'rmse_gps_on': 16.211, 'max_outage': 15.759, 'p95': 22.659, 'final': 20.357}
+ekf3 {'rmse': 4.615, 'rmse_gps_on': 2.515, 'max_outage': 9.919, 'p95': 9.521, 'final': 1.633, 'inside_95': 0.925}
+ekf5 {'rmse': 3.217, 'rmse_gps_on': 1.926, 'max_outage': 7.119, 'p95': 6.366, 'final': 0.921, 'inside_95': 0.946}
+ekf5_tuned {'rmse': 3.366, 'rmse_gps_on': 1.929, 'max_outage': 7.266, 'p95': 6.62, 'final': 0.997, 'inside_95': 0.987}
