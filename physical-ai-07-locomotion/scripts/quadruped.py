@@ -74,10 +74,11 @@ class Quadruped(gym.Env):
     rhythm signal the trained policy only walked while its exploration noise shook it. Action: joint angle targets relative to
     standing, scaled by 0.4 rad."""
 
-    def __init__(self, randomize=False, cond=None, seed=None, target_speed=0.3):
+    def __init__(self, randomize=False, cond=None, seed=None, target_speed=0.3, start_noise=False):
         self.m = mujoco.MjModel.from_xml_string(model_xml())
         self.d = mujoco.MjData(self.m)
         self.randomize = randomize
+        self.start_noise = start_noise
         self.fixed_cond = cond or {}
         self.target = target_speed
         self.rng = np.random.default_rng(seed)
@@ -137,6 +138,11 @@ class Quadruped(gym.Env):
         mujoco.mj_resetData(self.m, self.d)
         self.d.qpos[2] = 0.25 + c.get("rough_cm", 0.0) / 100
         self.d.qpos[7:] = STAND
+        if self.start_noise:                   # no two runs start alike: pose, heading and speed vary a little
+            self.d.qpos[7:] += self.rng.uniform(-0.05, 0.05, 12)
+            tilt = self.rng.uniform(-0.03, 0.03, 3)
+            self.d.qpos[3:7] = np.r_[1.0, tilt / 2] / np.linalg.norm(np.r_[1.0, tilt / 2])
+            self.d.qvel[:3] = self.rng.uniform(-0.1, 0.1, 3)
         self.d.ctrl[:] = STAND
         mujoco.mj_forward(self.m, self.d)
         self.buf = [STAND.copy()] * (self.delay_steps + 1)
@@ -152,7 +158,7 @@ class Quadruped(gym.Env):
     def obs(self):
         d = self.d
         R = d.xmat[1].reshape(3, 3)
-        g = R.T @ np.array([0, 0, -1.0])
+        g = R.T @ (self.m.opt.gravity / np.linalg.norm(self.m.opt.gravity))   # what a tilt sensor feels: includes the slope
         v = R.T @ d.qvel[:3]
         w = d.qvel[3:6]
         clock = 2 * np.pi * GAIT_HZ * self.t

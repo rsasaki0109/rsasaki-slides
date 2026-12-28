@@ -50,19 +50,26 @@ class PPOPolicy:
         return a[0]
 
 
-def _hand_score(p):
-    env = Quadruped()
-    rs = [run_episode(env, TrotGait(*p), s) for s in range(3)]
+def _hand_score(args):
+    p, seeds = args
+    env = Quadruped(start_noise=True)
+    rs = [run_episode(env, TrotGait(*p), s) for s in seeds]
     return (sum(r["fell"] for r in rs), abs(np.mean([r["speed"] for r in rs]) - 0.3)), p
 
 
 def tune_hand():
-    """Grid search on flat ground only (like tuning a real robot in the lab): fewest falls, then
-    speed closest to 0.3 m/s. Rhythm, hip swing, knee lift, pitch and roll balance gains."""
+    """Search on flat ground only (like tuning a real robot in the lab): fewest falls, then speed
+    closest to 0.3 m/s. Rhythm, hip swing, knee lift, pitch and roll balance gains. Two rounds:
+    3 runs of every setting, then 20 other runs of the 100 best, so that a setting which was
+    merely lucky three times is not picked."""
     grid = list(itertools.product([1.5, 2.0, 2.5, 3.0], [0.1, 0.15, 0.2, 0.25, 0.3], [0.2, 0.3, 0.4, 0.6],
                                   [-1.0, -0.5, 0.0, 0.5, 1.0], [-1.0, -0.5, 0.0, 0.5, 1.0]))
     with mp.get_context("spawn").Pool(4) as pool:
-        return min(pool.map(_hand_score, grid, chunksize=10))[1]
+        scores = pool.map(_hand_score, [(p, range(3)) for p in grid], chunksize=10)
+        final = pool.map(_hand_score, [(s[1], range(100, 120)) for s in sorted(scores)[:100]], chunksize=2)
+    print(f"{sum(s[0][0] == 0 for s in scores)} of {len(grid)} gaits never fell on flat ground (3 runs each)")
+    print(f"{sum(s[0][0] == 0 for s in final)} of the 100 best never fell in 20 more runs")
+    return min(final)[1]
 
 
 POLICIES = {}
@@ -76,7 +83,7 @@ def init(paths, hand):
 
 def job(args):
     ctrl, cname, seed = args
-    env = Quadruped(cond=dict(CONDS[cname]) or {"slope_deg": 0.0})
+    env = Quadruped(cond=dict(CONDS[cname]) or {"slope_deg": 0.0}, start_noise=True)
     r = run_episode(env, POLICIES[ctrl](), seed)
     r.update(controller=ctrl, cond=cname, seed=seed)
     return r
