@@ -1,0 +1,2 @@
+noise 2mm  seen 100  unseen 97  box: 99  cylinder: 99  sphere: 100  capsule: 96  ellipsoid: 99  lshape: 95
+noise 10mm  seen 98  unseen 91  box: 94  cylinder: 99  sphere: 100  capsule: 95  ellipsoid: 99  lshape: 79
